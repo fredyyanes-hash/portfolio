@@ -1942,3 +1942,43 @@ body.light-theme .cs-nav { background: rgba(248,243,234,0.95); border-color: rgb
 body.light-theme .modal-gallery img { border-color: rgba(22,20,16,0.12); }
 body.light-theme .modal-gallery figcaption { color: rgba(22,20,16,0.6); }
 body.light-theme .modal-stat { border-color: rgba(22,20,16,0.12); }
+
+/* ============================================================
+   RESUME PAGE (/resume/)
+   Reuses the case study page layout.
+   ============================================================ */
+.rs-role { font-size: 1rem !important; font-weight: 600; color: var(--accent) !important; margin: -0.25rem 0 1.25rem; letter-spacing: 0.02em; }
+.rs-page .detail-hero-copy { margin-bottom: 1.5rem; max-width: 640px; }
+.rs-contact { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.25rem; list-style: none; padding: 0; }
+.rs-contact li { margin: 0 !important; }
+.rs-contact a { color: var(--muted, rgba(248,247,249,0.65)); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(253,214,13,0.5); transition: color 0.2s; }
+.rs-contact a:hover { color: var(--accent); }
+.rs-entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; flex-wrap: wrap; }
+.rs-entry-head h3 { margin-bottom: 0.25rem !important; }
+.rs-date { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); white-space: nowrap; }
+.rs-org { font-size: 0.875rem !important; margin-bottom: 0.75rem; }
+.rs-entry .rs-org:last-child { margin-bottom: 0; }
+.rs-entry .detail-list { margin-top: 0; }
+.rs-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.rs-tags .tag { font-size: 0.8125rem; padding: 0.4rem 0.9rem; }
+.rs-subhead { margin-top: 3rem; }
+.rs-center-actions { justify-content: center; }
+
+/* About section: resume + contact buttons side by side */
+.about-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.about-actions .about-cta { margin-top: 0; }
+
+@media print {
+  .rs-page .cs-nav, .rs-page .cs-skip, .rs-page .scroll-top-btn, .rs-page .cs-actions, .rs-page .detail-center { display: none !important; }
+  .rs-page, .rs-page.light-theme { background: #fff !important; color: #111 !important; }
+  .rs-page .d-card { background: none !important; border: none !important; padding: 0.4rem 0 !important; box-shadow: none !important; }
+  .rs-page .detail-main section { padding: 0.75rem 0 !important; border: none !important; max-width: none; }
+  .rs-page .detail-main p, .rs-page .detail-main li, .rs-page .rs-contact a { color: #222 !important; }
+  .rs-page .detail-main h1, .rs-page .detail-main h2, .rs-page .detail-main h3 { color: #111 !important; }
+  .rs-page .tag { opacity: 1 !important; transform: none !important; animation: none !important; border: none !important; background: none !important; color: #222 !important; padding: 0 0.4rem 0 0 !important; }
+  .rs-page .rs-date, .rs-page .rs-role { color: #7a5c00 !important; }
+}
+.rs-page .d-grid-2 .d-card + .d-card { margin-top: 0; }
+a.nav-link { display: inline-block; line-height: normal; }
+/* Keep the About column inside the screen on phones (a wide child was stretching it past the edge) */
+@media (max-width: 900px) { .about-inner { grid-template-columns: minmax(0, 1fr); } }

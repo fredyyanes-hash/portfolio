@@ -413,6 +413,8 @@ const enToEs = {
   'About': 'Acerca',
   'Projects': 'Proyectos',
   'Contact': 'Contacto',
+  'Resume': 'Currículum',
+  'View Resume': 'Ver Currículum',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
   'GRAPHIC': 'DISEÑADOR',
   'DESIGNER': 'GRÁFICO',
