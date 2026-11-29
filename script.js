@@ -260,7 +260,7 @@ const moreProjects = [
         { src: "images/carbonellas/chef-coats.webp", alt: "A black chef coat with the gold logo and a white chef coat with the color logo, side by side on a dark background", caption: "Chef coats with the logo on the chest." },
         { src: "images/carbonellas/social-hour-menu.webp", alt: "A Social Hour bar menu card in a wooden stand, with the Carbonella's logo at the top and a gold frame", caption: "The Social Hour card for the bar." },
         { src: "images/carbonellas/aprons.webp", alt: "Three aprons, gray, white and black, each with the Carbonella's logo on the chest", caption: "Server aprons in three colors." },
-        { src: "images/carbonellas/collateral.webp", alt: "Four more Carbonella's pieces: a square coaster, a dark cloth napkin with the gold logo, a kraft to-go box with a printed sleeve and a kraft to-go bag", caption: "A coaster, a cloth napkin and to-go packaging." },
+        { src: "images/carbonellas/coaster-napkin.webp", alt: "A stack of white square coasters with the color Carbonella's logo next to a folded dark cloth napkin with a tan stripe and the mark in a corner", caption: "A coaster and a cloth napkin for the table." },
         { src: "images/carbonellas/logo-development-2024.webp", alt: "My 2024 logo development in Illustrator, in eight numbered steps: a pencil draft, a traced outline, line variations, color studies, the final mark with color and type studies with Bodoni", caption: "My 2024 logo development, from a pencil draft to type studies with Bodoni.", size: "small" }
       ],
       outcome: "A class logo became a restaurant brand that holds up from a coaster to a street sign and from spot ink to gold foil on leather. Coming back to it two years later taught me to judge a logo by where it will live, not only by how it looks on the artboard, and that depth can come from flat color instead of effects.",
@@ -788,7 +788,7 @@ Object.assign(enToEs, {
   "Chef coats with the logo on the chest.": "Chaquetas de chef con el logo en el pecho.",
   "The Social Hour card for the bar.": "La carta de Social Hour para el bar.",
   "Server aprons in three colors.": "Delantales de mesero en tres colores.",
-  "A coaster, a cloth napkin and to-go packaging.": "Un posavasos, una servilleta de tela y empaques para llevar.",
+  "A coaster and a cloth napkin for the table.": "Un posavasos y una servilleta de tela para la mesa.",
   "My 2024 logo development, from a pencil draft to type studies with Bodoni.": "El desarrollo de mi logo en 2024, desde un borrador a lápiz hasta estudios de tipografía con Bodoni.",
   "A class logo became a restaurant brand that holds up from a coaster to a street sign and from spot ink to gold foil on leather. Coming back to it two years later taught me to judge a logo by where it will live, not only by how it looks on the artboard, and that depth can come from flat color instead of effects.": "Un logo de clase se convirtió en una marca de restaurante que funciona desde un posavasos hasta un letrero en la calle, y desde la tinta directa hasta el foil dorado sobre cuero. Volver a él dos años después me enseñó a juzgar un logo por el lugar donde va a vivir, no solo por cómo se ve en la mesa de trabajo, y que la profundidad puede venir del color plano en lugar de los efectos."
 });
