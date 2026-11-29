@@ -296,20 +296,6 @@ const moreProjects = [
     }
   },
   {
-    title: "Chocochitos Cereal",
-    description: "Cereal box design celebrating Latino heritage with pastel colors, playful patterns and a cow mascot.",
-    category: "Packaging Design",
-    image: "https://cdn.myportfolio.com/3b674604-b9ac-4701-bc24-d881b2abd8fb/e6572677-8e38-47da-b182-56e5e0adac51.jpg?h=6e937fd89ed7267650d98552e185c8d3",
-    details: {
-      overview: "A joyful packaging design for Chocochitos Cereal that celebrates Latino culture through vibrant visuals and playful design elements.",
-      role: "Packaging Designer – Conceptualized and executed the complete package design including illustrations, typography, and production files.",
-      tools: ["Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"],
-      challenge: "Create a cereal box that stands out on crowded shelves while authentically representing Latino culture and appealing to both children and parents.",
-      solution: "Charming cow mascot surrounded by lively pastel colors and patterns inspired by Latino folk art, with cheerful typography and clear information hierarchy.",
-      outcome: "A finished cereal box design with an original mascot and full front panel. It taught me to balance a playful illustration with the information a package has to carry.",
-    }
-  },
-  {
     title: "Back 2 The Future",
     description: "Fan redesign of the Back to the Future movie poster, drawn in Illustrator for a 2024 vector class assignment and reworked in 2026 for my portfolio review class into a campaign with billboards and an 8 ft lobby standee.",
     category: "Vector Illustration",
@@ -485,7 +471,6 @@ const enToEs = {
   'UI/UX Design': 'Diseño UI/UX',
   'Print Design': 'Diseño Impreso',
   'Branding': 'Branding',
-  'Packaging Design': 'Diseño de Empaque',
   'Vector Illustration': 'Ilustración Vectorial',
   'Restaurant Branding': 'Branding de Restaurante',
   'Product Packaging': 'Empaque de Producto',
@@ -651,11 +636,9 @@ Object.assign(enToEs, {
 });
 
 Object.assign(enToEs, {
-  'Cereal box design celebrating Latino heritage with pastel colors, playful patterns and a cow mascot.': 'Diseño de caja de cereal que celebra la herencia latina con colores pastel, patrones juguetones y una mascota de vaca.',
   'A finished comic cover that carries the look of a film scene into a single printed image. It taught me how much lighting and a limited palette can set the mood of a piece.': 'Una portada de cómic terminada que lleva el estilo de una escena de cine a una sola imagen impresa. Me enseñó cuánto pueden definir el ambiente de una pieza la iluminación y una paleta limitada.',
   'A finished, print-ready poster built from the visual language of the 1980s. It pushed me to study a period style closely before reworking it.': 'Un póster terminado y listo para imprimir, construido con el lenguaje visual de los años 80. Me llevó a estudiar a fondo el estilo de una época antes de reinterpretarlo.',
   'A brand identity for a restaurant concept, from the logo to the color palette and collateral. It was practice in building a system that works across a menu, a sign and a screen.': 'Una identidad de marca para un concepto de restaurante, desde el logo hasta la paleta de colores y las piezas impresas. Fue práctica para crear un sistema que funcione en un menú, un letrero y una pantalla.',
-  'A finished cereal box design with an original mascot and full front panel. It taught me to balance a playful illustration with the information a package has to carry.': 'Un diseño de caja de cereal terminado, con una mascota original y el panel frontal completo. Me enseñó a equilibrar una ilustración divertida con la información que debe llevar un empaque.',
   'A finished can design for an energy drink concept. It was practice in making a package read from across a store shelf.': 'Un diseño de lata terminado para un concepto de bebida energética. Fue práctica para lograr que un empaque se lea desde el otro lado del pasillo de una tienda.'
 });
 
