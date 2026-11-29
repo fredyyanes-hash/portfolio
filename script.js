@@ -227,6 +227,7 @@ const moreProjects = [
     description: "Brand identity for Carbonella's, a French-inspired steakhouse in Orlando's Thornton Park. I first designed it in Illustrator for a 2024 vector class assignment and rebuilt it in 2026 with a new logo, two spot colors and 18 branded mockups.",
     category: "Restaurant Branding",
     image: "images/carbonellas/cover-menu-covers.webp",
+    imageFit: "contain",
     imageAlt: "Two dark leather menu covers on a cream surface, one closed with the Carbonella's logo hot-stamped in gold foil and one open to a Prix Fixe page",
     details: {
       overview: "Carbonella's is a fictional French-inspired steakhouse in the Thornton Park neighborhood of Orlando, with the tagline \"Steaks · Wine · Friends.\" It began in fall 2024 as Job 01, Restaurant Branding, in my Vector Illustration class (GRA2156): design a pictographic and typographic logo in Illustrator, in spot colors, and carry it onto a menu cover, a coaster or napkin and one more branded item. In 2026 I came back to it for my portfolio, redesigned the logo, set up a full logo system and placed it on 18 pieces, from leather menu covers and a blade sign to business cards, a wine label and chef coats.",
@@ -958,7 +959,7 @@ const CARD_W      = 286 + 20;
 function renderSlider() {
   slider.innerHTML = moreProjects.map((p, i) => `
     <div class="slider-card" data-index="${i}" role="button" tabindex="0" aria-label="${p.title}">
-      <div class="slider-card-image">
+      <div class="slider-card-image${p.imageFit === 'contain' ? ' slider-card-image--contain' : ''}">
         <img src="${p.image}" alt="${p.imageAlt || p.title}" loading="lazy">
         <span class="slider-card-category">${p.category}</span>
       </div>
