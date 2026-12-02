@@ -335,7 +335,6 @@ const moreProjects = [
       ],
       gallery: [
         { src: "images/nachodaddys/before-after.webp", alt: "Two versions of the Nacho Daddy's badge side by side: on the left, the 2023 logo with a black-and-white chef mascot in a yellow-green ring with thin ring type; on the right, the 2026 logo with a full-color mascot, bold 8-Heavy ring type and a brush Taqueria banner", caption: "Left: the logo in 2023. Right: the 2026 redesign." },
-        { src: "images/nachodaddys/logo-system.webp", alt: "The Nacho Daddy's logo system: the primary color badge, a one-color black badge, a mascot head icon, a taco favicon at four sizes, and horizontal logos in color and black with the name in 8-Heavy over a brush Taqueria banner", caption: "The logo system, from the primary badge to the taco favicon." },
         { src: "images/nachodaddys/brand-kit.webp", alt: "The Nacho Daddy's brand kit: a header with the badge, the horizontal logo and the line Tex-Mex Taqueria, Orlando, FL, then the primary logo with clear space notes, logo variations, six color swatches from Charcoal to Cream, 8-Heavy and Helvetica Neue type samples, and applications", caption: "The brand kit: logos, colors, type and applications." },
         { src: "images/nachodaddys/truck-wrap-graphics.webp", alt: "The truck wrap graphics laid out flat: the color badge, a black banner reading Tex-Mex Taqueria, Orlando, FL, a gold Find Us panel with the head icon and @nachodaddys, a lime brush stroke with nachodaddys.com, gold brush strokes and paint splatter", caption: "The wrap graphics before they went on the truck." },
         { src: "images/nachodaddys/stationery-set.webp", alt: "The Nacho Daddy's stationery set on a tan background: a folder, letterhead, envelopes, a phone case, an ID badge, a spiral notebook with the badge, business cards for Sean O'Brian, glasses, a USB drive, pencils and round stickers with the badge, head icon and taco favicon", caption: "The stationery set. The contact details come from the class brief." },
@@ -551,7 +550,6 @@ const enToEs = {
   "Put it on apparel": "Lo llevé a la ropa",
   "In Photoshop I printed the badge on a cap and a T-shirt, smaller on the cap and larger on the shirt, using blend modes and a displacement map so the print follows the folds and texture of the fabric.": "En Photoshop estampé la insignia en una gorra y una camiseta, más pequeña en la gorra y más grande en la camiseta, con modos de fusión y un mapa de desplazamiento para que la impresión siga los pliegues y la textura de la tela.",
   "Left: the logo in 2023. Right: the 2026 redesign.": "Izquierda: el logo en 2023. Derecha: el rediseño de 2026.",
-  "The logo system, from the primary badge to the taco favicon.": "El sistema de logos, de la insignia principal al favicon del taco.",
   "The brand kit: logos, colors, type and applications.": "El kit de marca: logos, colores, tipografía y aplicaciones.",
   "The wrap graphics before they went on the truck.": "Los gráficos de rotulación antes de pasar al camión.",
   "The stationery set. The contact details come from the class brief.": "El set de papelería. Los datos de contacto vienen del brief de clase.",
