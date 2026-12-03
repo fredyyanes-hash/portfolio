@@ -80,40 +80,79 @@ const moreProjects = [
     }
   },
   {
-    title: "VersaEmerge: Paint It Black",
-    description: "Five-page band website redesigned around the song \"Paint It Black\" by VersaEmerge, built for my Interactive Graphic Design classes at Valencia College and published live on GitHub Pages.",
-    category: "Web Design",
-    image: "images/versaemerge/cover-devices-mockup.webp",
+    title: "Back 2 The Future",
+    description: "Fan redesign of the Back to the Future movie poster, drawn in Illustrator for a 2024 vector class assignment and reworked in 2026 for my portfolio review class into a campaign with billboards and an 8 ft lobby standee.",
+    category: "Vector Illustration",
+    image: "images/bttf/cover-billboard.webp",
     details: {
-      overview: "I redesigned the VersaEmerge band website around a single song, \"Paint It Black.\" The brief asked for a site that tells the song's story through imagery and is easy to navigate. The finished site has five connected pages (Home, The Story, The Band, Tours and a Merch store) in one gothic visual system: dark forest and corridor photography, red-to-pink gradients and glass panels.",
-      role: "UI/UX Designer & Front-End Developer – I designed the layouts, type and color in Figma, then moved the code into its own GitHub repository and built each page in React and TypeScript.",
-      tools: ["Figma", "Figma Make", "React", "TypeScript", "Tailwind CSS", "Vite", "GitHub Pages"],
-      challenge: "The project started as a two-page prototype that only worked inside the Figma preview. The Story, Band and Merch links did nothing, several buttons were only for show, and some photos weighed up to 4.9 MB. I had to turn a good-looking mockup into a real website a fan could use on any device.",
-      solution: "I kept the visual system the same on every page and designed each new page around what a fan does next: hear the song, meet the band, find a show or buy a shirt. Each page went in as its own reviewed update, and the site publishes itself to GitHub Pages every time I make a change.",
-      processTitle: "From Prototype to Live Site",
+      overview: "Back 2 The Future is my fan redesign of the Back to the Future movie poster. It began in 2024 as Job 02, Vector Movie Poster, in my Vector Illustration class (GRA2156). The assignment: design a poster for a movie of your choice while emulating the style of a designer from a set list. I paired Back to the Future with Morag Myerscough and drew Marty, Doc Brown, Einstein and the DeLorean in vector. In 2026 I reworked the poster for my portfolio review class with a new Myerscough-inspired palette, then carried it into a campaign: a city billboard, a street poster, a billboard at night and an 8 ft layered floor standee for a theater lobby.",
+      role: "Illustrator & Designer – I drew the characters and the DeLorean in vector, recolored the poster with a palette inspired by Morag Myerscough, and extended it into billboards and an 8 ft layered floor standee.",
+      tools: ["Adobe Illustrator", "Adobe Photoshop"],
+      challenge: "The brief asked for a poster that looks more like the designer's style than the movie's and doesn't recreate an existing poster, but still reads as a real movie poster: the title, top billing, at least three lines of credits, a release date, and studio logos and a rating in vector. Everything had to be made in Illustrator, with no photos, Image Trace, pre-made artwork, drop shadows, glows or blend modes, and a limited palette of CMYK global swatches. In 2026 the same illustration also had to hold up from a poster to a billboard to an 8 ft standee.",
+      solution: "I sat Marty on the hood of the DeLorean, with the gull-wing doors open and Doc and Einstein beside it, and set them on a road of bright stripes that leads to the title. The bold, geometric color comes from Morag Myerscough's public art, and the BACK 2 THE FUTURE title is set in a blocky 80s style, in perspective.",
+      processTitle: "From Sketches to Campaign",
       stats: [
-        { value: "2 → 5", label: "pages live online" },
-        { value: "6 → 17", label: "tour dates in one list" },
-        { value: "0 → 3", label: "products you can add to a cart" },
-        { value: "4.9 MB → 67 KB", label: "band photo size" }
+        { value: "15 → 5", label: "thumbnail sketches narrowed to refined layouts" },
+        { value: "1 → 3", label: "formats: poster, billboard and floor standee" },
+        { value: "8 ft", label: "layered floor standee for a theater lobby" },
+        { value: "2024 → 2026", label: "from class assignment to portfolio review campaign" }
       ],
       updates: [
-        { title: "Published the site", text: "I exported the design from Figma to a GitHub repository and set up automatic publishing, so every update goes live on its own and my class can review the real site at any time." },
-        { title: "Told the song's story", text: "The new Story page is built around the \"Paint It Black\" concept and the song's Rolling Stones roots: a forest hero, a Spotify player, a pull quote from the lyric that inspired the site and a paint-drip image frame that ties the visuals to the title. Before, the Story link fell back to the homepage." },
-        { title: "Gave the band a page", text: "I grew the homepage's band section into a full Band page with member profiles, a timeline of nine milestones from 2006 to 2025 and a discography list." },
-        { title: "Redesigned Tours", text: "Six identical ticket cards became a tour hub: a \"Paint It Black World Tour\" hero with a live countdown, 17 dates in one list with status badges, upcoming and past tabs, a region filter, a city search, three VIP packages and an FAQ. Dates and prices are placeholder content." },
-        { title: "Opened a merch store", text: "The homepage's merch button used to do nothing. Now it opens a store with product cards, a quick-view window, a size guide and a working cart. The add-to-cart button shows the running price and asks for a size first, and checkout is labeled \"opens soon\" until a real shop is connected." },
-        { title: "Put the logo on apparel", text: "I placed the new Halo Wings logo on a hoodie and a trucker hat to test it as a product graphic, large across a chest and small on a cap panel. It reads clearly at both sizes, so both mockups became the store's lead products." },
-        { title: "Made it light and mobile", text: "Every new page works on phones. I converted the heaviest photos to WebP: the band photo went from 4.9 MB to 67 KB with no visible loss, and each product photo is 10 to 42 KB." }
+        { title: "Brainstormed the film", text: "I started with word association: time travel, flux, 88 mph, the clock tower, Hill Valley in 1955 and 1985, the lightning strike and the hoverboard chase. For the style I listed neon and metallic colors, lightning, clocks and wires, retro-futurism and blocky 80s type." },
+        { title: "Studied the film and a designer", text: "I collected screenshots from the movie and noted what stood out: the neon time machine, Marty in a cap and in sunglasses, and how much the placement of the characters matters. For my designer study I chose Morag Myerscough, whose bold colors and geometric patterns gave the poster its energy." },
+        { title: "Sketched 15 ideas, then 5", text: "The brief asked for 15 thumbnails, each a unique concept with the main image, the title and a block for credits. Mine used the DeLorean, Marty, the hoverboard and the clock tower. I refined my top 5 with clean lines, the full title and the credit block. The final layout grew out of those: Marty with the DeLorean, the gull-wing doors open and a bold title in perspective." },
+        { title: "Drew it in vector", text: "Following the brief, I made the whole poster in Illustrator with no photos or effects. I drew Marty, Doc Brown, Einstein and the DeLorean with clean outlines, then built the striped road, the arrows and the title around them, with top billing, credits and studio logos laid out like a real movie poster." },
+        { title: "Reworked it for portfolio review", text: "In 2026 I went back to the poster for my portfolio review class and changed only its color. I kept the drawing as it was, finished coloring the outlines and moved the palette closer to Myerscough: pink, orange, yellow, green and purple stripes behind a teal DeLorean." },
+        { title: "Took it to the street", text: "In Photoshop I placed the poster on a city billboard, on a brick wall under a rail bridge and on a billboard at night, to see how it reads at street scale, by day and after dark." },
+        { title: "Built an 8 ft lobby standee", text: "I split the artwork into layers for an 8 ft floor standee: a back panel, a raised layer with the DeLorean and the characters, a raised title, and a base with COMING SOON, SUMMER 2027 and Myerscough-style color bars. Then I placed it in a theater lobby mockup." }
       ],
       gallery: [
-        { src: "images/versaemerge/phones.webp", alt: "Four phone screens of the VersaEmerge site: the Story, Band, Tours and Merch pages", caption: "On a phone: the Story, Band, Tours and Merch pages." },
-        { src: "images/versaemerge/pages.webp", alt: "Four desktop pages of the VersaEmerge site: The Story, The Band, Tours and the Merch store", caption: "The new pages on desktop: The Story, The Band, Tours and the Merch store." },
-        { src: "images/versaemerge/shop-flow.webp", alt: "Merch store quick-view window for the Halo Wings Hoodie next to the slide-out cart", caption: "The shopping flow: pick a color, size and quantity in quick view, then check the slide-out cart." },
-        { src: "images/versaemerge/logo-apparel.webp", alt: "The Halo Wings logo on a white hoodie and a trucker hat, next to the logo on its own", caption: "The Halo Wings logo on a hoodie and a trucker hat, the store's lead products." }
+        { src: "images/bttf/lobby-standee.webp", alt: "The Back 2 The Future floor standee in a movie theater lobby, with the DeLorean and characters raised off the back panel and a purple base that reads Coming Soon, Summer 2027", caption: "The 8 ft layered floor standee in a theater lobby." },
+        { src: "images/bttf/street-poster.webp", alt: "The Back 2 The Future poster on a brick wall under a rail bridge, with bicycles parked on the wet sidewalk below", caption: "The poster on a street wall." },
+        { src: "images/bttf/night-billboard.webp", alt: "The Back 2 The Future poster lit up on a roadside billboard at night, with streetlights and passing cars", caption: "The billboard at night." },
+        { src: "images/bttf/sketches.webp", alt: "Pencil sketches for the poster: a page of 15 numbered thumbnails and a page of 5 refined layouts with Marty and the DeLorean", caption: "The 15 thumbnail sketches and the 5 refined layouts that led to the final poster.", size: "small" },
+        { src: "images/bttf/full-poster.webp", alt: "The full Back 2 The Future poster in a silver Coming Soon display frame: Marty sits on the hood of the DeLorean with Doc and Einstein beside it, under the title and cast names, with the credits and studio logos at the bottom", caption: "The finished poster in a Coming Soon frame.", size: "poster" }
       ],
-      outcome: "A two-page prototype became a five-page website anyone can visit. Every navigation link now opens a real page, and a fan can find a show or fill a cart in a few taps. Building it for real taught me to plan for what a visitor does next, how each page works on a phone and how heavy each image is.",
-      link: { href: "https://fredyyanes-hash.github.io/versaemerge/", label: "Visit the Live Site" },
+      outcome: "A 2024 class assignment became a small campaign that shows one illustration working at every size, from a poster to a billboard to an 8 ft standee. Coming back to it two years later showed me how much color alone can change a finished piece, and building the standee made me think of the artwork in layers instead of as one flat image.",
+    }
+  },
+  {
+    title: "AllergyGuard Pro",
+    description: "A mobile app that helps restaurant servers check a guest's allergies against the whole menu, explain each answer and keep a record. A solo UX/UI project for my Advanced Interactive Design II class in fall 2026, from interviews to 51 high-fidelity screens and a clickable prototype.",
+    category: "UI/UX Design",
+    image: "images/allergyguard/cover-phones.webp",
+    imageAlt: "The AllergyGuard Pro app icon and wordmark next to three phone screens: the allergen picker, the results for 54 dishes and a dish detail",
+    details: {
+      overview: "AllergyGuard Pro is a mobile app for restaurant staff, with the tagline \"Allergy checks at the speed of service.\" When a guest names a food allergy, the server confirms it, taps the allergens, and the app checks every dish and sub-recipe on the menu. Each dish comes back Safe, Modify, Unsafe or Unverified, with the reason and the exact ingredient path, and the server logs a consult so the restaurant has a record of what the guest was told. It was the Freelance Job project in my Advanced Interactive Design II class in fall 2026, for AllergyGuard Technologies, a fictional food-safety startup in Orlando from the class brief. The sample restaurant, Harbor & Vine, is fictional too.",
+      role: "UX/UI Designer (solo) – I did the research and interviews, the information architecture, wireframes, visual identity and design system, 51 high-fidelity screens for iPhone and an interactive Figma prototype with 7 flows.",
+      tools: ["Figma", "Figma Make", "Adobe Photoshop", "Adobe Stock", "Phosphor Icons"],
+      challenge: "During a busy service, a server has seconds to tell a guest which dishes are safe. The answer lives in a binder, sub-recipes, supplier labels and one chef's memory. Hidden sources like stocks, butters and oils get missed, and nothing records what the guest was told. It matters: about 1 in 10 U.S. adults has a food allergy (FARE; Gupta et al., 2019), and in a CDC study of 278 restaurants only 33% of servers had any food allergy training (Radke et al., 2017).",
+      solution: "Servers are the primary users, and chefs and managers review what the app can't confirm. Every status pairs an icon, a word and a color, never color alone, and Unverified adds a dashed border so it reads even in grayscale. Each flagged dish shows the path, not just the verdict, like Tilefish › Seafood velouté › Shrimp stock, with the allergen marked in highlighter yellow. Unverified dishes go to a chef, with a script for the server to tell the guest, and every consult saves the table, seat, allergens, dishes, staff and time, then locks.",
+      processTitle: "From the Guest's Question to a Saved Record",
+      stats: [
+        { value: "5", label: "interviews with kitchen staff" },
+        { value: "18", label: "secondary sources, from the CDC and FDA to FARE" },
+        { value: "48 → 51", label: "grayscale wireframes to high-fidelity screens" },
+        { value: "7", label: "clickable flows in the Figma prototype" }
+      ],
+      updates: [
+        { title: "Researched the problem", text: "I interviewed 5 kitchen staff, from an executive chef to a line cook, and read 18 secondary sources. A menu analysis of the client's 14 sample dishes showed that reading one dish's notes takes about 33 seconds before any cross-checking, and that 6 of the 14 share one chicken stock. I also audited 5 tools and practices, from the paper binder to Toast KDS, and none of them records the answer given to the guest." },
+        { title: "Defined who it's for", text: "Eight insights shaped the product, among them: speed is safety, trust needs a reason, and no record means no defense. My primary persona is Maya Torres, a server who says \"I can't tell a guest 'I think it's fine'\". She is a composite built from the research, not a real participant. The goals were a full check in 3 taps or fewer and under 30 seconds, a reason for every flag and no guessing." },
+        { title: "Mapped the structure", text: "I made a sitemap, a content outline and 3 user flows, then drew 48 grayscale wireframes. The app settled on five tabs: Service, Check, Consults, Menu and Profile. The main flow runs from Service to Allergens, Results, Dish detail and a saved consult, with error paths for missing fields, a check that didn't finish and an Unverified dish." },
+        { title: "Cut the scope (Oct 15)", text: "After instructor feedback that the first plan was too big, I made servers the primary user, cut features like AI ingredient review, dark mode and camera label scanning, and started the main flow after the server confirms the allergens with the guest. Spanish moved into Profile." },
+        { title: "Rebranded from amber to teal (Nov 7)", text: "The first visual direction was amber. I rebuilt the palette around teal (#0E7490), moved Modify from amber to violet so it could never be mistaken for a warning, and kept yellow only as a highlighter for allergens. The mark is a shield with a check on a teal app icon, set with Inter and DM Mono." },
+        { title: "Reworked it after review (Nov 19)", text: "My instructor's note was that \"much of the app appears similar to a low-fidelity wireframe.\" I added teal header bands, solid status chips, tinted summary tiles, a status-colored edge on each dish card, icon tiles on menu rows, back links on Menu and Consults and a profile photo, and set 12 px as the minimum text size everywhere." },
+        { title: "Planned the usability test", text: "I wrote a test plan for 3 participants, 2 servers and 1 sous chef, covering the check, explain, Unverified, log, search and settings tasks. The sessions haven't been run yet, so this case study reports no test results." }
+      ],
+      gallery: [
+        { src: "images/allergyguard/welcome-in-hand.webp", alt: "A smiling server in a white apron holds up a phone showing the AllergyGuard Pro welcome screen, with the shield app icon, the line Every allergy answer, in seconds, and a Get started button", caption: "The Welcome screen in a Photoshop device mockup." },
+        { src: "images/allergyguard/allergy-check-flow.webp", alt: "Five phone screens in a row: the Service home with a New allergy check button, the allergen picker with Sesame and Shellfish selected, results for 54 dishes split into Unsafe, Unverified, Modify and Safe, the dish detail for Coriander Scented Red Snapper, and a Consult saved confirmation for Table 12, Seat 3", caption: "The main flow, from the guest's question to a saved record." },
+        { src: "images/allergyguard/key-screens.webp", alt: "Four phone screens: the Menu searched by dish or ingredient, tonight's Consults by table and seat, the Profile with account and preferences, and Accessibility settings with English or Spanish, text size, bold text and reduce motion", caption: "The Menu, Consults, Profile and Accessibility screens." },
+        { src: "images/allergyguard/wireframes-to-hifi.webp", alt: "Three pairs of phone screens, each a grayscale wireframe next to its final teal version: the allergen picker, the results list and the dish detail", caption: "Grayscale wireframes next to the final screens." },
+        { src: "images/allergyguard/design-system.webp", alt: "The AllergyGuard Pro design system: teal primary colors, a yellow highlighter, ink and background swatches, the Safe, Modify, Unsafe and Unverified status colors and chips, accessibility rules, the shield app icon and wordmark, and Inter and DM Mono type samples", caption: "The color palette, status chips, type and app icon." },
+        { src: "images/allergyguard/instructor-review-iteration.webp", alt: "Before and after versions of the Results and Menu screens after the instructor review: the after versions add teal header bands, solid status chips, a colored edge on each dish card and icon tiles on menu rows", caption: "Results and Menu, before and after my instructor's review." }
+      ],
+      outcome: "A class brief became an app that answers a guest's allergy question for every dish on the menu, with a reason the server can repeat and a record the restaurant can stand behind. Working solo from interviews to prototype taught me to cut scope early and design for the floor, with gloves, glare and noise in mind, and the instructor review showed me that a clear structure only feels finished once color and hierarchy do the work at a glance.",
     }
   },
   {
@@ -184,6 +223,43 @@ const moreProjects = [
       ],
       outcome: "VoteSource turns a page of turnout data into a site someone can read on a phone in a few minutes. Every fact comes from a named source, the colors and wording take no side, and the page ends at a form that helps people take the next step. The project taught me to design from the audience out: who they are, how much time they have and what makes them trust the numbers.",
       link: { href: "https://fredyyanes-hash.github.io/VoteSource/", label: "Visit the Live Site" },
+    }
+  },
+  {
+    title: "VersaEmerge: Paint It Black",
+    description: "Five-page band website redesigned around the song \"Paint It Black\" by VersaEmerge, built for my Interactive Graphic Design classes at Valencia College and published live on GitHub Pages.",
+    category: "Web Design",
+    image: "images/versaemerge/cover-devices-mockup.webp",
+    details: {
+      overview: "I redesigned the VersaEmerge band website around a single song, \"Paint It Black.\" The brief asked for a site that tells the song's story through imagery and is easy to navigate. The finished site has five connected pages (Home, The Story, The Band, Tours and a Merch store) in one gothic visual system: dark forest and corridor photography, red-to-pink gradients and glass panels.",
+      role: "UI/UX Designer & Front-End Developer – I designed the layouts, type and color in Figma, then moved the code into its own GitHub repository and built each page in React and TypeScript.",
+      tools: ["Figma", "Figma Make", "React", "TypeScript", "Tailwind CSS", "Vite", "GitHub Pages"],
+      challenge: "The project started as a two-page prototype that only worked inside the Figma preview. The Story, Band and Merch links did nothing, several buttons were only for show, and some photos weighed up to 4.9 MB. I had to turn a good-looking mockup into a real website a fan could use on any device.",
+      solution: "I kept the visual system the same on every page and designed each new page around what a fan does next: hear the song, meet the band, find a show or buy a shirt. Each page went in as its own reviewed update, and the site publishes itself to GitHub Pages every time I make a change.",
+      processTitle: "From Prototype to Live Site",
+      stats: [
+        { value: "2 → 5", label: "pages live online" },
+        { value: "6 → 17", label: "tour dates in one list" },
+        { value: "0 → 3", label: "products you can add to a cart" },
+        { value: "4.9 MB → 67 KB", label: "band photo size" }
+      ],
+      updates: [
+        { title: "Published the site", text: "I exported the design from Figma to a GitHub repository and set up automatic publishing, so every update goes live on its own and my class can review the real site at any time." },
+        { title: "Told the song's story", text: "The new Story page is built around the \"Paint It Black\" concept and the song's Rolling Stones roots: a forest hero, a Spotify player, a pull quote from the lyric that inspired the site and a paint-drip image frame that ties the visuals to the title. Before, the Story link fell back to the homepage." },
+        { title: "Gave the band a page", text: "I grew the homepage's band section into a full Band page with member profiles, a timeline of nine milestones from 2006 to 2025 and a discography list." },
+        { title: "Redesigned Tours", text: "Six identical ticket cards became a tour hub: a \"Paint It Black World Tour\" hero with a live countdown, 17 dates in one list with status badges, upcoming and past tabs, a region filter, a city search, three VIP packages and an FAQ. Dates and prices are placeholder content." },
+        { title: "Opened a merch store", text: "The homepage's merch button used to do nothing. Now it opens a store with product cards, a quick-view window, a size guide and a working cart. The add-to-cart button shows the running price and asks for a size first, and checkout is labeled \"opens soon\" until a real shop is connected." },
+        { title: "Put the logo on apparel", text: "I placed the new Halo Wings logo on a hoodie and a trucker hat to test it as a product graphic, large across a chest and small on a cap panel. It reads clearly at both sizes, so both mockups became the store's lead products." },
+        { title: "Made it light and mobile", text: "Every new page works on phones. I converted the heaviest photos to WebP: the band photo went from 4.9 MB to 67 KB with no visible loss, and each product photo is 10 to 42 KB." }
+      ],
+      gallery: [
+        { src: "images/versaemerge/phones.webp", alt: "Four phone screens of the VersaEmerge site: the Story, Band, Tours and Merch pages", caption: "On a phone: the Story, Band, Tours and Merch pages." },
+        { src: "images/versaemerge/pages.webp", alt: "Four desktop pages of the VersaEmerge site: The Story, The Band, Tours and the Merch store", caption: "The new pages on desktop: The Story, The Band, Tours and the Merch store." },
+        { src: "images/versaemerge/shop-flow.webp", alt: "Merch store quick-view window for the Halo Wings Hoodie next to the slide-out cart", caption: "The shopping flow: pick a color, size and quantity in quick view, then check the slide-out cart." },
+        { src: "images/versaemerge/logo-apparel.webp", alt: "The Halo Wings logo on a white hoodie and a trucker hat, next to the logo on its own", caption: "The Halo Wings logo on a hoodie and a trucker hat, the store's lead products." }
+      ],
+      outcome: "A two-page prototype became a five-page website anyone can visit. Every navigation link now opens a real page, and a fan can find a show or fill a cart in a few taps. Building it for real taught me to plan for what a visitor does next, how each page works on a phone and how heavy each image is.",
+      link: { href: "https://fredyyanes-hash.github.io/versaemerge/", label: "Visit the Live Site" },
     }
   },
   {
@@ -267,45 +343,6 @@ const moreProjects = [
     }
   },
   {
-    title: "AllergyGuard Pro",
-    description: "A mobile app that helps restaurant servers check a guest's allergies against the whole menu, explain each answer and keep a record. A solo UX/UI project for my Advanced Interactive Design II class in fall 2026, from interviews to 51 high-fidelity screens and a clickable prototype.",
-    category: "UI/UX Design",
-    image: "images/allergyguard/cover-phones.webp",
-    imageAlt: "The AllergyGuard Pro app icon and wordmark next to three phone screens: the allergen picker, the results for 54 dishes and a dish detail",
-    details: {
-      overview: "AllergyGuard Pro is a mobile app for restaurant staff, with the tagline \"Allergy checks at the speed of service.\" When a guest names a food allergy, the server confirms it, taps the allergens, and the app checks every dish and sub-recipe on the menu. Each dish comes back Safe, Modify, Unsafe or Unverified, with the reason and the exact ingredient path, and the server logs a consult so the restaurant has a record of what the guest was told. It was the Freelance Job project in my Advanced Interactive Design II class in fall 2026, for AllergyGuard Technologies, a fictional food-safety startup in Orlando from the class brief. The sample restaurant, Harbor & Vine, is fictional too.",
-      role: "UX/UI Designer (solo) – I did the research and interviews, the information architecture, wireframes, visual identity and design system, 51 high-fidelity screens for iPhone and an interactive Figma prototype with 7 flows.",
-      tools: ["Figma", "Figma Make", "Adobe Photoshop", "Adobe Stock", "Phosphor Icons"],
-      challenge: "During a busy service, a server has seconds to tell a guest which dishes are safe. The answer lives in a binder, sub-recipes, supplier labels and one chef's memory. Hidden sources like stocks, butters and oils get missed, and nothing records what the guest was told. It matters: about 1 in 10 U.S. adults has a food allergy (FARE; Gupta et al., 2019), and in a CDC study of 278 restaurants only 33% of servers had any food allergy training (Radke et al., 2017).",
-      solution: "Servers are the primary users, and chefs and managers review what the app can't confirm. Every status pairs an icon, a word and a color, never color alone, and Unverified adds a dashed border so it reads even in grayscale. Each flagged dish shows the path, not just the verdict, like Tilefish › Seafood velouté › Shrimp stock, with the allergen marked in highlighter yellow. Unverified dishes go to a chef, with a script for the server to tell the guest, and every consult saves the table, seat, allergens, dishes, staff and time, then locks.",
-      processTitle: "From the Guest's Question to a Saved Record",
-      stats: [
-        { value: "5", label: "interviews with kitchen staff" },
-        { value: "18", label: "secondary sources, from the CDC and FDA to FARE" },
-        { value: "48 → 51", label: "grayscale wireframes to high-fidelity screens" },
-        { value: "7", label: "clickable flows in the Figma prototype" }
-      ],
-      updates: [
-        { title: "Researched the problem", text: "I interviewed 5 kitchen staff, from an executive chef to a line cook, and read 18 secondary sources. A menu analysis of the client's 14 sample dishes showed that reading one dish's notes takes about 33 seconds before any cross-checking, and that 6 of the 14 share one chicken stock. I also audited 5 tools and practices, from the paper binder to Toast KDS, and none of them records the answer given to the guest." },
-        { title: "Defined who it's for", text: "Eight insights shaped the product, among them: speed is safety, trust needs a reason, and no record means no defense. My primary persona is Maya Torres, a server who says \"I can't tell a guest 'I think it's fine'\". She is a composite built from the research, not a real participant. The goals were a full check in 3 taps or fewer and under 30 seconds, a reason for every flag and no guessing." },
-        { title: "Mapped the structure", text: "I made a sitemap, a content outline and 3 user flows, then drew 48 grayscale wireframes. The app settled on five tabs: Service, Check, Consults, Menu and Profile. The main flow runs from Service to Allergens, Results, Dish detail and a saved consult, with error paths for missing fields, a check that didn't finish and an Unverified dish." },
-        { title: "Cut the scope (Oct 15)", text: "After instructor feedback that the first plan was too big, I made servers the primary user, cut features like AI ingredient review, dark mode and camera label scanning, and started the main flow after the server confirms the allergens with the guest. Spanish moved into Profile." },
-        { title: "Rebranded from amber to teal (Nov 7)", text: "The first visual direction was amber. I rebuilt the palette around teal (#0E7490), moved Modify from amber to violet so it could never be mistaken for a warning, and kept yellow only as a highlighter for allergens. The mark is a shield with a check on a teal app icon, set with Inter and DM Mono." },
-        { title: "Reworked it after review (Nov 19)", text: "My instructor's note was that \"much of the app appears similar to a low-fidelity wireframe.\" I added teal header bands, solid status chips, tinted summary tiles, a status-colored edge on each dish card, icon tiles on menu rows, back links on Menu and Consults and a profile photo, and set 12 px as the minimum text size everywhere." },
-        { title: "Planned the usability test", text: "I wrote a test plan for 3 participants, 2 servers and 1 sous chef, covering the check, explain, Unverified, log, search and settings tasks. The sessions haven't been run yet, so this case study reports no test results." }
-      ],
-      gallery: [
-        { src: "images/allergyguard/welcome-in-hand.webp", alt: "A smiling server in a white apron holds up a phone showing the AllergyGuard Pro welcome screen, with the shield app icon, the line Every allergy answer, in seconds, and a Get started button", caption: "The Welcome screen in a Photoshop device mockup." },
-        { src: "images/allergyguard/allergy-check-flow.webp", alt: "Five phone screens in a row: the Service home with a New allergy check button, the allergen picker with Sesame and Shellfish selected, results for 54 dishes split into Unsafe, Unverified, Modify and Safe, the dish detail for Coriander Scented Red Snapper, and a Consult saved confirmation for Table 12, Seat 3", caption: "The main flow, from the guest's question to a saved record." },
-        { src: "images/allergyguard/key-screens.webp", alt: "Four phone screens: the Menu searched by dish or ingredient, tonight's Consults by table and seat, the Profile with account and preferences, and Accessibility settings with English or Spanish, text size, bold text and reduce motion", caption: "The Menu, Consults, Profile and Accessibility screens." },
-        { src: "images/allergyguard/wireframes-to-hifi.webp", alt: "Three pairs of phone screens, each a grayscale wireframe next to its final teal version: the allergen picker, the results list and the dish detail", caption: "Grayscale wireframes next to the final screens." },
-        { src: "images/allergyguard/design-system.webp", alt: "The AllergyGuard Pro design system: teal primary colors, a yellow highlighter, ink and background swatches, the Safe, Modify, Unsafe and Unverified status colors and chips, accessibility rules, the shield app icon and wordmark, and Inter and DM Mono type samples", caption: "The color palette, status chips, type and app icon." },
-        { src: "images/allergyguard/instructor-review-iteration.webp", alt: "Before and after versions of the Results and Menu screens after the instructor review: the after versions add teal header bands, solid status chips, a colored edge on each dish card and icon tiles on menu rows", caption: "Results and Menu, before and after my instructor's review." }
-      ],
-      outcome: "A class brief became an app that answers a guest's allergy question for every dish on the menu, with a reason the server can repeat and a record the restaurant can stand behind. Working solo from interviews to prototype taught me to cut scope early and design for the floor, with gloves, glare and noise in mind, and the instructor review showed me that a clear structure only feels finished once color and hierarchy do the work at a glance.",
-    }
-  },
-  {
     title: "Nacho Daddy's Taqueria",
     description: "Logo redesign and brand kit for Nacho Daddy's, a Tex-Mex food truck in Orlando. I first designed the badge in 2023 for my Graphic Design Essentials class and rebuilt it in 2026 as a full-color logo system with stationery, a truck wrap and apparel.",
     category: "Restaurant Branding",
@@ -342,43 +379,6 @@ const moreProjects = [
         { src: "images/nachodaddys/colorway-explorations.webp", alt: "Eight colorways of the Nacho Daddy's badge in navy, red, orange, blue, green, black, pink and brown rings, each with a different font, and four favicon ideas: two mascot heads, an ND monogram and a lone star", caption: "Eight colorways and four favicon ideas I explored and set aside.", size: "small" }
       ],
       outcome: "A black-and-white class logo became a food truck brand that works from the side of a truck to a 16-pixel favicon. Coming back to it three years later taught me to keep what a logo already does well, like its character and its badge shape, and fix what holds it back, like the type, the shape and how it reads at small sizes.",
-    }
-  },
-  {
-    title: "Back 2 The Future",
-    description: "Fan redesign of the Back to the Future movie poster, drawn in Illustrator for a 2024 vector class assignment and reworked in 2026 for my portfolio review class into a campaign with billboards and an 8 ft lobby standee.",
-    category: "Vector Illustration",
-    image: "images/bttf/cover-billboard.webp",
-    details: {
-      overview: "Back 2 The Future is my fan redesign of the Back to the Future movie poster. It began in 2024 as Job 02, Vector Movie Poster, in my Vector Illustration class (GRA2156). The assignment: design a poster for a movie of your choice while emulating the style of a designer from a set list. I paired Back to the Future with Morag Myerscough and drew Marty, Doc Brown, Einstein and the DeLorean in vector. In 2026 I reworked the poster for my portfolio review class with a new Myerscough-inspired palette, then carried it into a campaign: a city billboard, a street poster, a billboard at night and an 8 ft layered floor standee for a theater lobby.",
-      role: "Illustrator & Designer – I drew the characters and the DeLorean in vector, recolored the poster with a palette inspired by Morag Myerscough, and extended it into billboards and an 8 ft layered floor standee.",
-      tools: ["Adobe Illustrator", "Adobe Photoshop"],
-      challenge: "The brief asked for a poster that looks more like the designer's style than the movie's and doesn't recreate an existing poster, but still reads as a real movie poster: the title, top billing, at least three lines of credits, a release date, and studio logos and a rating in vector. Everything had to be made in Illustrator, with no photos, Image Trace, pre-made artwork, drop shadows, glows or blend modes, and a limited palette of CMYK global swatches. In 2026 the same illustration also had to hold up from a poster to a billboard to an 8 ft standee.",
-      solution: "I sat Marty on the hood of the DeLorean, with the gull-wing doors open and Doc and Einstein beside it, and set them on a road of bright stripes that leads to the title. The bold, geometric color comes from Morag Myerscough's public art, and the BACK 2 THE FUTURE title is set in a blocky 80s style, in perspective.",
-      processTitle: "From Sketches to Campaign",
-      stats: [
-        { value: "15 → 5", label: "thumbnail sketches narrowed to refined layouts" },
-        { value: "1 → 3", label: "formats: poster, billboard and floor standee" },
-        { value: "8 ft", label: "layered floor standee for a theater lobby" },
-        { value: "2024 → 2026", label: "from class assignment to portfolio review campaign" }
-      ],
-      updates: [
-        { title: "Brainstormed the film", text: "I started with word association: time travel, flux, 88 mph, the clock tower, Hill Valley in 1955 and 1985, the lightning strike and the hoverboard chase. For the style I listed neon and metallic colors, lightning, clocks and wires, retro-futurism and blocky 80s type." },
-        { title: "Studied the film and a designer", text: "I collected screenshots from the movie and noted what stood out: the neon time machine, Marty in a cap and in sunglasses, and how much the placement of the characters matters. For my designer study I chose Morag Myerscough, whose bold colors and geometric patterns gave the poster its energy." },
-        { title: "Sketched 15 ideas, then 5", text: "The brief asked for 15 thumbnails, each a unique concept with the main image, the title and a block for credits. Mine used the DeLorean, Marty, the hoverboard and the clock tower. I refined my top 5 with clean lines, the full title and the credit block. The final layout grew out of those: Marty with the DeLorean, the gull-wing doors open and a bold title in perspective." },
-        { title: "Drew it in vector", text: "Following the brief, I made the whole poster in Illustrator with no photos or effects. I drew Marty, Doc Brown, Einstein and the DeLorean with clean outlines, then built the striped road, the arrows and the title around them, with top billing, credits and studio logos laid out like a real movie poster." },
-        { title: "Reworked it for portfolio review", text: "In 2026 I went back to the poster for my portfolio review class and changed only its color. I kept the drawing as it was, finished coloring the outlines and moved the palette closer to Myerscough: pink, orange, yellow, green and purple stripes behind a teal DeLorean." },
-        { title: "Took it to the street", text: "In Photoshop I placed the poster on a city billboard, on a brick wall under a rail bridge and on a billboard at night, to see how it reads at street scale, by day and after dark." },
-        { title: "Built an 8 ft lobby standee", text: "I split the artwork into layers for an 8 ft floor standee: a back panel, a raised layer with the DeLorean and the characters, a raised title, and a base with COMING SOON, SUMMER 2027 and Myerscough-style color bars. Then I placed it in a theater lobby mockup." }
-      ],
-      gallery: [
-        { src: "images/bttf/lobby-standee.webp", alt: "The Back 2 The Future floor standee in a movie theater lobby, with the DeLorean and characters raised off the back panel and a purple base that reads Coming Soon, Summer 2027", caption: "The 8 ft layered floor standee in a theater lobby." },
-        { src: "images/bttf/street-poster.webp", alt: "The Back 2 The Future poster on a brick wall under a rail bridge, with bicycles parked on the wet sidewalk below", caption: "The poster on a street wall." },
-        { src: "images/bttf/night-billboard.webp", alt: "The Back 2 The Future poster lit up on a roadside billboard at night, with streetlights and passing cars", caption: "The billboard at night." },
-        { src: "images/bttf/sketches.webp", alt: "Pencil sketches for the poster: a page of 15 numbered thumbnails and a page of 5 refined layouts with Marty and the DeLorean", caption: "The 15 thumbnail sketches and the 5 refined layouts that led to the final poster.", size: "small" },
-        { src: "images/bttf/full-poster.webp", alt: "The full Back 2 The Future poster in a silver Coming Soon display frame: Marty sits on the hood of the DeLorean with Doc and Einstein beside it, under the title and cast names, with the credits and studio logos at the bottom", caption: "The finished poster in a Coming Soon frame.", size: "poster" }
-      ],
-      outcome: "A 2024 class assignment became a small campaign that shows one illustration working at every size, from a poster to a billboard to an 8 ft standee. Coming back to it two years later showed me how much color alone can change a finished piece, and building the standee made me think of the artwork in layers instead of as one flat image.",
     }
   },
   {
@@ -1010,6 +1010,8 @@ allNavLinks.forEach(link => {
   });
 });
 
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
 // Scroll spy + parallax + nav shrink
 window.addEventListener('scroll', () => {
   const scrollPos = window.scrollY + 160;
@@ -1032,6 +1034,9 @@ window.addEventListener('scroll', () => {
   } else {
     mainNav.classList.remove('nav-scrolled');
   }
+
+  // Skip the parallax and sliding headline for visitors who ask for reduced motion
+  if (reduceMotion.matches) return;
 
   // About parallax layers
   const aboutSection = qs('#about');
