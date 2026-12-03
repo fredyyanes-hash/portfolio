@@ -401,10 +401,9 @@ const moreProjects = [
 function qs(sel, ctx = document) { return ctx.querySelector(sel); }
 function qsa(sel, ctx = document) { return [...ctx.querySelectorAll(sel)]; }
 
-// Sizes the glow outline in real pixels so the moving highlight traces the
-// OUTSIDE of each pill (SVG attributes work in every browser, including Safari).
+// Sizes the glow outline in real pixels so the moving highlight runs along
+// each pill's own border line (SVG attributes work in every browser, including Safari).
 const GLOW_OFFSET = 100; // matches --container-offset in style.css
-const GLOW_OUTSET = 5;   // gap between the button edge and the travelling line
 
 function sizeGlow(button) {
   const w = button.offsetWidth;
@@ -415,6 +414,9 @@ function sizeGlow(button) {
   // The SVG is positioned from the padding edge, so step back over the border.
   const borderLeft = parseFloat(style.borderLeftWidth) || 0;
   const borderTop = parseFloat(style.borderTopWidth) || 0;
+  // Centre the line on the border itself (not outside it, not inside the pill).
+  const inset = (borderLeft || 1) / 2;
+  const GLOW_OUTSET = -inset;
   const rw = w + GLOW_OUTSET * 2;
   const rh = h + GLOW_OUTSET * 2;
   const rx = Math.min(radius + GLOW_OUTSET, rh / 2, rw / 2);
@@ -493,8 +495,8 @@ const enToEs = {
   'About': 'Acerca',
   'Projects': 'Proyectos',
   'Contact': 'Contacto',
-  'Resume': 'Currículum',
-  'View Resume': 'Ver Currículum',
+  'Resume': 'Résumé',
+  'View Resume': 'Ver Résumé',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
   "Intentional and strategic by nature, I am an Interactive Graphic Designer who blends the craftsmanship of high-pressure culinary leadership with UI/UX design, web design, and visual communication to create refined menus, promotions, branding, and websites for the hospitality industry, work that's as functional as it is tasteful.": 'Intencional y estratégico por naturaleza, soy un Diseñador Gráfico Interactivo que combina el oficio del liderazgo culinario bajo presión con el diseño UI/UX, el diseño web y la comunicación visual para crear menús, promociones, branding y sitios web refinados para la industria de la hospitalidad: trabajo tan funcional como de buen gusto.',
   'Selected Work': 'Trabajos Seleccionados',

@@ -66,8 +66,8 @@ enhanceGlowButtons();
 const enToEs = {
   'Skip to content': 'Saltar al contenido',
   'Portfolio': 'Portafolio',
-  'Resume sections': 'Secciones del currículum',
-  'Resume': 'Currículum',
+  'Resume sections': 'Secciones del résumé',
+  'Resume': 'Résumé',
   'Profile': 'Perfil',
   'Experience': 'Experiencia',
   'Education': 'Educación',
@@ -75,8 +75,8 @@ const enToEs = {
   'Awards': 'Premios',
   'Interactive Graphic Designer · Orlando, FL': 'Diseñador Gráfico Interactivo · Orlando, FL',
   'UI/UX · Web Design · Hospitality Branding': 'UI/UX · Diseño Web · Marcas de Hospitalidad',
-  'Download resume': 'Descargar currículum',
-  'Download Resume': 'Descargar Currículum',
+  'Download resume': 'Descargar résumé',
+  'Download Resume': 'Descargar Résumé',
   'ATS Version': 'Versión ATS',
   'The designed PDF is for people. The ATS version is plain, single-column text for online job applications.': 'El PDF diseñado es para personas. La versión ATS es texto simple en una columna para solicitudes de empleo en línea.',
   'Open to junior roles': 'Disponible para puestos junior',
@@ -152,7 +152,7 @@ const esToEn = Object.fromEntries(Object.entries(enToEs).map(([en, es]) => [es, 
 
 const TITLES = {
   en: 'Resume | Fredy J Yanes – Interactive Graphic Designer',
-  es: 'Currículum | Fredy J Yanes – Diseñador Gráfico Interactivo',
+  es: 'Résumé | Fredy J Yanes – Diseñador Gráfico Interactivo',
 };
 
 let currentLanguage = 'en';
