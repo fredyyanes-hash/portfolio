@@ -1948,3 +1948,110 @@ body.light-theme .modal-stat { border-color: rgba(22,20,16,0.12); }
 html[lang="es"] .hero-title {
   line-height: 1.04;
 }
+
+/* ============================================================
+   BACKGROUNDS PASS (Dec 2026): one soft "warm spotlight" motif
+   that alternates sides down the page, with no hard edges
+   ============================================================ */
+
+/* Hero: the grid fades out instead of ending on a hard line */
+.hero-section::before {
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 35% 40%, #000 30%, transparent 80%);
+          mask-image: radial-gradient(ellipse 80% 70% at 35% 40%, #000 30%, transparent 80%);
+}
+
+/* Hero: the glows sit behind the photo instead of tinting it */
+.hero-image-wrapper { isolation: isolate; }
+.hero-deco { z-index: -1; box-shadow: none; }
+
+/* Hero: scroll cue lines up with the content column */
+.scroll-cue {
+  width: 100%;
+  max-width: 1060px;
+  margin-inline: auto;
+}
+
+/* About: soft light instead of hard-edged discs */
+.about-bg-layer { box-shadow: none; }
+.layer-1 {
+  width: 760px;
+  height: 760px;
+  background: radial-gradient(closest-side, rgba(253,214,13,0.10), transparent);
+}
+.layer-2 { display: none; }
+.about-section,
+body.light-theme .about-section { background: none; }
+
+/* Selected Work: light from the left on a faint band */
+.more-projects-section {
+  position: relative;
+  background:
+    radial-gradient(60rem 26rem at 0% 55%, rgba(253,214,13,0.07), transparent 70%),
+    linear-gradient(180deg, transparent, rgba(255,255,255,0.025) 18%, rgba(255,255,255,0.025) 82%, transparent);
+  border-block: 1px solid rgba(255,255,255,0.06);
+}
+body.light-theme .more-projects-section {
+  background:
+    radial-gradient(60rem 26rem at 0% 55%, rgba(253,214,13,0.14), transparent 70%),
+    linear-gradient(180deg, transparent, rgba(120,83,26,0.05) 18%, rgba(120,83,26,0.05) 82%, transparent);
+  border-color: rgba(38,31,20,0.08);
+}
+
+/* Featured case study: light from the right, card lifted */
+.featured-section {
+  position: relative;
+  background: radial-gradient(50rem 30rem at 100% 60%, rgba(253,214,13,0.07), transparent 70%);
+}
+body.light-theme .featured-section {
+  background: radial-gradient(50rem 30rem at 100% 60%, rgba(253,214,13,0.14), transparent 70%);
+}
+.featured-card {
+  box-shadow: 0 30px 80px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(253,214,13,0.10);
+}
+body.light-theme .featured-card {
+  box-shadow: 0 30px 70px -24px rgba(65,48,26,0.28), 0 0 0 1px rgba(159,120,0,0.14);
+}
+
+/* Contact: the page ends warm */
+.contact-section::before {
+  background: radial-gradient(ellipse 50% 55% at 50% 60%, rgba(253,214,13,0.11), transparent 70%);
+}
+body.light-theme .contact-section::before {
+  background: radial-gradient(ellipse 50% 55% at 50% 60%, rgba(253,214,13,0.22), transparent 70%);
+}
+
+/* Fine grain so the dark gradients don't band */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Calmer section headings so the work leads */
+.more-header .section-title,
+.featured-header .section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+/* Light mode: readable gold on cream */
+body.light-theme .hero-greeting { color: #8a6a00; }
+body.light-theme .hero-greeting::before { background: #8a6a00; }
+body.light-theme .about-title em { color: #9f7800; }
+body.light-theme .view-project-link { color: #8a6a00; }
+
+/* Mobile: the theme and language toggles stay at the top instead of
+   floating over the text while scrolling */
+@media (max-width: 768px) {
+  .sticky-controls { position: relative; top: 0; }
+}
+
+/* Reduced motion: stop the moving grid and the looping scroll cue */
+@media (prefers-reduced-motion: reduce) {
+  .hero-section::before,
+  .scroll-line::after { animation: none; }
+}
