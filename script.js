@@ -380,20 +380,6 @@ const moreProjects = [
       ],
       outcome: "A black-and-white class logo became a food truck brand that works from the side of a truck to a 16-pixel favicon. Coming back to it three years later taught me to keep what a logo already does well, like its character and its badge shape, and fix what holds it back, like the type, the shape and how it reads at small sizes.",
     }
-  },
-  {
-    title: "Zens Bolt Energy Drink",
-    description: "Bold energy drink packaging with electrifying graphics, dynamic typography, and vibrant color scheme designed to capture attention.",
-    category: "Product Packaging",
-    image: "https://i.pinimg.com/736x/46/c0/5a/46c05ad62207032d9ea807a351b37249.jpg",
-    details: {
-      overview: "High-impact packaging design for Zen's Bolt Energy Drink, focused on shelf impact through bold graphics and strategic use of color and typography.",
-      role: "Packaging Designer – Concept development, graphic design, illustration, and production-ready package artwork.",
-      tools: ["Adobe Illustrator", "Adobe Photoshop", "3D Mockup Tools"],
-      challenge: "Break through in the competitive energy drink category with packaging that captures attention and communicates energy and performance.",
-      solution: "Electrifying graphics with lightning bolt motifs, explosive color combinations, aggressive typography, and dynamic angles.",
-      outcome: "A finished can design for an energy drink concept. It was practice in making a package read from across a store shelf.",
-    }
   }
 ];
 
@@ -501,11 +487,6 @@ const enToEs = {
   "I'm an Interactive Graphic Designer and former Chef de Cuisine. I create branding, menus, promotions and websites for the hospitality industry.": 'Soy Diseñador Gráfico Interactivo y ex Chef de Cuisine. Creo branding, menús, promociones y sitios web para la industria de la hospitalidad.',
   'Selected Work': 'Trabajos Seleccionados',
   'Featured Case Study': 'Caso de Estudio Destacado',
-  "High-impact packaging design for Zen's Bolt Energy Drink, focused on shelf impact through bold graphics and strategic use of color and typography.": 'Diseño de empaque de alto impacto para la bebida energética Zen\'s Bolt, enfocado en destacar en el estante con gráficos audaces y un uso estratégico del color y la tipografía.',
-  'Packaging Designer – Concept development, graphic design, illustration, and production-ready package artwork.': 'Diseñador de Empaque: desarrollo del concepto, diseño gráfico, ilustración y artes finales listos para producción.',
-  '3D Mockup Tools': 'Herramientas de Mockup 3D',
-  'Break through in the competitive energy drink category with packaging that captures attention and communicates energy and performance.': 'Destacar en la competida categoría de bebidas energéticas con un empaque que capte la atención y comunique energía y rendimiento.',
-  'Electrifying graphics with lightning bolt motifs, explosive color combinations, aggressive typography, and dynamic angles.': 'Gráficos eléctricos con motivos de rayos, combinaciones de color explosivas, tipografía agresiva y ángulos dinámicos.',
   'from class assignment to portfolio piece': 'de tarea de clase a pieza de portafolio',
   'One project fully documented from problem to solution.': 'Un proyecto documentado por completo, del problema a la solución.',
   'GRAPHIC': 'DISEÑADOR',
@@ -520,6 +501,7 @@ const enToEs = {
   "The pivot to design was intentional, not accidental. After years in leadership I wanted a creative challenge that matched my standards. Graphic & Interactive Design at Valencia College gave me that — and it turns out a kitchen and a design system aren't that different. Both run on prep, structure, refinement, and delivery.": 'El cambio hacia el diseño fue intencional, no accidental. Después de años liderando equipos, quería un reto creativo que estuviera a la altura de mis estándares. Graphic & Interactive Design en Valencia College me dio eso, y resulta que una cocina y un sistema de diseño no son tan distintos. Ambos funcionan con preparación, estructura, refinamiento y entrega.',
   'I approach design the same way I approached the kitchen: with discipline, clarity, and a focus on delivering work that performs.': 'Abordo el diseño de la misma forma en que abordé la cocina: con disciplina, claridad y enfoque en entregar trabajo que funcione.',
   "Let's Work Together": 'Trabajemos Juntos',
+  'Copy email address': 'Copiar dirección de correo',
   'What I Work With': 'Herramientas y Enfoques',
   'Brand Identity': 'Identidad de Marca',
   'Typography': 'Tipografía',
@@ -567,9 +549,7 @@ const enToEs = {
   'Branding': 'Branding',
   'Vector Illustration': 'Ilustración Vectorial',
   'Restaurant Branding': 'Branding de Restaurante',
-  'Product Packaging': 'Empaque de Producto',
   'Comprehensive promotional campaign for a romantic comedy film featuring vibrant poster design, social media ads, and billboard campaign.': 'Campaña promocional integral para una comedia romántica con pósters vibrantes, anuncios para redes sociales y vallas publicitarias.',
-  'Bold energy drink packaging with electrifying graphics, dynamic typography, and vibrant color scheme designed to capture attention.': 'Empaque audaz para bebida energética con gráficos eléctricos, tipografía dinámica y colores vibrantes diseñados para llamar la atención.',
   "Logo redesign and brand kit for Nacho Daddy's, a Tex-Mex food truck in Orlando. I first designed the badge in 2023 for my Graphic Design Essentials class and rebuilt it in 2026 as a full-color logo system with stationery, a truck wrap and apparel.": "Rediseño de logo y kit de marca para Nacho Daddy's, un food truck Tex-Mex en Orlando. Diseñé la insignia en 2023 para mi clase de Graphic Design Essentials y la reconstruí en 2026 como un sistema de logos a todo color, con papelería, rotulación del camión y ropa.",
   "Nacho Daddy's Taqueria is a fictional Tex-Mex food truck in Orlando, Florida, from a class brief. I first designed its logo in spring 2023 in my Graphic Design Essentials class: a black-and-white chef mascot with a mustache, holding a taco and a spatula inside a yellow-green ring. In 2026 I came back to it for my portfolio and turned it into a full-color logo system with a brand kit, a stationery set, a truck wrap and apparel mockups.": "Nacho Daddy's Taqueria es un food truck Tex-Mex ficticio en Orlando, Florida, de un brief de clase. Diseñé su logo en la primavera de 2023 en mi clase de Graphic Design Essentials: una mascota de chef en blanco y negro con bigote, que sostiene un taco y una espátula dentro de un anillo amarillo verdoso. En 2026 volví a él para mi portafolio y lo convertí en un sistema de logos a todo color con kit de marca, papelería, rotulación del camión y mockups de ropa.",
   "Brand Designer – I redesigned the logo, built the logo system and brand kit, chose the colors and type, and placed the brand on stationery, a food truck and apparel in Illustrator and Photoshop.": "Diseñador de Marca – Rediseñé el logo, armé el sistema de logos y el kit de marca, elegí los colores y la tipografía, y apliqué la marca en papelería, un food truck y ropa en Illustrator y Photoshop.",
@@ -761,7 +741,6 @@ Object.assign(enToEs, {
 Object.assign(enToEs, {
   'A finished comic cover that carries the look of a film scene into a single printed image. It taught me how much lighting and a limited palette can set the mood of a piece.': 'Una portada de cómic terminada que lleva el estilo de una escena de cine a una sola imagen impresa. Me enseñó cuánto pueden definir el ambiente de una pieza la iluminación y una paleta limitada.',
   'A brand identity for a restaurant concept, from the logo to the color palette and collateral. It was practice in building a system that works across a menu, a sign and a screen.': 'Una identidad de marca para un concepto de restaurante, desde el logo hasta la paleta de colores y las piezas impresas. Fue práctica para crear un sistema que funcione en un menú, un letrero y una pantalla.',
-  'A finished can design for an energy drink concept. It was practice in making a package read from across a store shelf.': 'Un diseño de lata terminado para un concepto de bebida energética. Fue práctica para lograr que un empaque se lea desde el otro lado del pasillo de una tienda.'
 });
 
 Object.assign(enToEs, {
@@ -991,6 +970,51 @@ languageToggle?.addEventListener('click', () => {
   const nextLanguage = currentLanguage === 'es' ? 'en' : 'es';
   localStorage.setItem('portfolio-language', nextLanguage);
   setLanguage(nextLanguage);
+});
+
+// ==================== COPY EMAIL ====================
+// mailto links need a mail app. For visitors without one (for example, Gmail in
+// the browser), the "Copy email address" button puts the address on the clipboard.
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text);
+  }
+  return new Promise((resolve, reject) => {
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.appendChild(field);
+    field.select();
+    const ok = document.execCommand('copy');
+    field.remove();
+    ok ? resolve() : reject(new Error('copy failed'));
+  });
+}
+
+qsa('.copy-email').forEach(button => {
+  let resetTimer;
+  button.addEventListener('click', () => {
+    const email = button.dataset.email;
+    const status = button.parentElement.querySelector('.copy-email-status');
+    const es = currentLanguage === 'es';
+    copyText(email).then(() => {
+      button.textContent = es ? 'Correo copiado ✓' : 'Email copied ✓';
+      button.classList.add('is-copied');
+      if (status) status.textContent = es ? `${email} copiado al portapapeles` : `${email} copied to clipboard`;
+    }).catch(() => {
+      // Clipboard blocked: show the address so it can be copied by hand
+      button.textContent = email;
+      if (status) status.textContent = email;
+    });
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(() => {
+      button.textContent = currentLanguage === 'es' ? 'Copiar dirección de correo' : 'Copy email address';
+      button.classList.remove('is-copied');
+      if (status) status.textContent = '';
+    }, 2500);
+  });
 });
 
 // ==================== MAIN NAV ====================

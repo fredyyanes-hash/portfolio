@@ -146,6 +146,7 @@ const enToEs = {
   'Like what you see?': '¿Te gusta lo que ves?',
   'View My Work': 'Ver Mi Trabajo',
   "Let's Work Together →": 'Trabajemos Juntos →',
+  'Copy email address': 'Copiar dirección de correo',
   'Scroll to top': 'Volver arriba',
 };
 const esToEn = Object.fromEntries(Object.entries(enToEs).map(([en, es]) => [es, en]));
@@ -224,6 +225,51 @@ languageToggle.addEventListener('click', () => {
   const next = currentLanguage === 'es' ? 'en' : 'es';
   saveSetting('portfolio-language', next);
   setLanguage(next);
+});
+
+// ==================== COPY EMAIL ====================
+// mailto links need a mail app. For visitors without one (for example, Gmail in
+// the browser), the "Copy email address" button puts the address on the clipboard.
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text);
+  }
+  return new Promise((resolve, reject) => {
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.appendChild(field);
+    field.select();
+    const ok = document.execCommand('copy');
+    field.remove();
+    ok ? resolve() : reject(new Error('copy failed'));
+  });
+}
+
+qsa('.copy-email').forEach(button => {
+  let resetTimer;
+  button.addEventListener('click', () => {
+    const email = button.dataset.email;
+    const status = button.parentElement.querySelector('.copy-email-status');
+    const es = currentLanguage === 'es';
+    copyText(email).then(() => {
+      button.textContent = es ? 'Correo copiado ✓' : 'Email copied ✓';
+      button.classList.add('is-copied');
+      if (status) status.textContent = es ? `${email} copiado al portapapeles` : `${email} copied to clipboard`;
+    }).catch(() => {
+      // Clipboard blocked: show the address so it can be copied by hand
+      button.textContent = email;
+      if (status) status.textContent = email;
+    });
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(() => {
+      button.textContent = currentLanguage === 'es' ? 'Copiar dirección de correo' : 'Copy email address';
+      button.classList.remove('is-copied');
+      if (status) status.textContent = '';
+    }, 2500);
+  });
 });
 
 // ==================== SECTION NAV ====================
