@@ -1150,6 +1150,7 @@ const modalCategory = qs('#modal-category');
 const modalTitle    = qs('#modal-title');
 const modalDesc     = qs('#modal-description');
 const modalDetails  = qs('#modal-details');
+const modalContent  = qs('#project-modal .modal-content');
 
 function openProjectModal(project) {
   modalImage.src     = project.image;
@@ -1175,6 +1176,10 @@ function openProjectModal(project) {
   translateTextNodes(modalOverlay);
 
   modalOverlay.classList.remove('hidden');
+  // Always start a case study at the top, even if the last one was scrolled down.
+  // Set after un-hiding: a hidden (display:none) element ignores scrollTop.
+  modalContent.scrollTop = 0;
+  modalOverlay.scrollTop = 0;
   document.body.style.overflow = 'hidden';
 }
 
