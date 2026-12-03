@@ -2089,6 +2089,103 @@ body.light-theme .view-project-link { color: #8a6a00; }
 a.nav-link { display: inline-block; line-height: normal; text-decoration: none; }
 a.mobile-link { text-decoration: none; }
 
+/* Desktop: "View Resume" and "Let's Work Together" sit on one row.
+   The left column is a little wider so both pills fit; phones stack them full width. */
+@media (min-width: 901px) {
+  .about-inner { grid-template-columns: 390px 1fr; gap: 4.5rem; }
+  .about-text { max-width: 390px; }
+  .about-actions { flex-wrap: nowrap; }
+  .about-actions .about-cta { padding-inline: 1.35rem; white-space: nowrap; }
+}
+@media (max-width: 520px) {
+  .about-actions { flex-direction: column; }
+  .about-actions .about-cta { width: 100%; justify-content: center; }
+}
+
+/* Copy-email helper next to every mailto button */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.copy-email {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  margin-top: 0.9rem; padding: 0.35rem 0.2rem;
+  font-size: 0.875rem; font-weight: 500;
+  color: var(--muted);
+  text-decoration: underline; text-underline-offset: 3px;
+  background: none; border: 0; cursor: pointer;
+}
+.copy-email:hover { color: var(--text); }
+.copy-email.is-copied { color: var(--accent); text-decoration: none; }
+.contact-content .copy-email { justify-content: center; }
+.rs-open .copy-email { margin-top: 0.6rem; }
+
+/* ============================================================
+   WCAG AA CONTRAST PASS (Dec 2026)
+   Every text colour below reaches 4.5:1 (3:1 for large text)
+   on its real background, in dark AND light mode.
+   ============================================================ */
+
+/* ---- Dark mode ---- */
+body { --muted-faint: rgba(248,247,249,0.56); }
+.footer { color: rgba(248,247,249,0.58); }
+.skills-label,
+.meta-item span.label { color: rgba(248,247,249,0.58); }
+.featured-subtitle { color: rgba(248,247,249,0.66); }
+.detail-nav-btn,
+.tab-btn { color: rgba(248,247,249,0.64); }
+.btn-secondary { border-color: rgba(248,247,249,0.48); }
+.dot { background: rgba(248,247,249,0.45); }
+.scroll-cue,
+.scroll-cue span { color: rgba(248,247,249,0.6); }
+
+/* Toggles: the letter or icon on the knob must read against the knob */
+.language-toggle:not(.is-spanish) .lang-en,
+.language-toggle.is-spanish .lang-es { color: #161410; text-shadow: none; }
+
+/* ---- Light mode ---- */
+body.light-theme {
+  --accent: #806100;              /* deeper gold: 5.4:1 on the cream page */
+  --muted-soft: rgba(22,20,16,0.64);
+  --muted-faint: rgba(22,20,16,0.62);
+}
+body.light-theme .scroll-cue,
+body.light-theme .footer,
+body.light-theme .skills-label,
+body.light-theme .meta-item span.label,
+body.light-theme .flip-card-label,
+body.light-theme .flip-side-label,
+body.light-theme .cs-compare-label { color: rgba(22,20,16,0.64); }
+body.light-theme .nav-link,
+body.light-theme .nav-icons a,
+body.light-theme .mobile-link,
+body.light-theme .detail-mobile-link,
+body.light-theme .detail-nav-btn,
+body.light-theme .tab-btn { color: rgba(22,20,16,0.68); }
+/* Hover states that used the bright gold, which is 1.4:1 on cream */
+body.light-theme .mobile-link:hover,
+body.light-theme .detail-mobile-link:hover,
+body.light-theme .detail-back:hover,
+body.light-theme .slider-arrow:hover,
+body.light-theme .scroll-top-btn:hover { color: var(--accent); }
+body.light-theme .hero-greeting { color: var(--accent); }
+body.light-theme .hero-greeting::before { background: var(--accent); }
+body.light-theme .hero-title { background: linear-gradient(135deg, #8a6a00 0%, #161410 74%); -webkit-background-clip: text; background-clip: text; }
+body.light-theme .about-title em { color: var(--accent); }
+body.light-theme .modal-stat-value,
+body.light-theme .step-num { color: var(--accent); }
+body.light-theme .step-num { border-color: rgba(128,97,0,0.45); }
+body.light-theme .rs-note { opacity: 1; }
+body.light-theme .btn-secondary { border-color: rgba(22,20,16,0.5); color: rgba(22,20,16,0.74); }
+body.light-theme .dot { background: rgba(22,20,16,0.5); }
+body.light-theme .scroll-cue span { color: rgba(22,20,16,0.64); }
+body.light-theme .language-toggle:not(.is-spanish) .lang-en,
+body.light-theme .language-toggle.is-spanish .lang-es { color: #fffaf1; text-shadow: none; }
+/* Softer shine on the dark knob so the letter on top of it stays readable */
+body.light-theme .theme-toggle::after,
+body.light-theme .language-toggle::after {
+  background:
+    radial-gradient(circle at 30% 22%, rgba(255,255,255,0.22), transparent 0.38rem),
+    linear-gradient(145deg, #27231c, #0c0b09);
+}
+
 @media print {
   .rs-page .cs-nav, .rs-page .cs-skip, .rs-page .scroll-top-btn, .rs-page .cs-actions, .rs-page .rs-downloads, .rs-page .rs-note, .rs-page .detail-center { display: none !important; }
   .rs-page, .rs-page.light-theme { background: #fff !important; color: #111 !important; }
