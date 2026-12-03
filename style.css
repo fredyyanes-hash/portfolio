@@ -89,10 +89,8 @@ a { color: inherit; text-decoration: none; }
 
 .glow-blur,
 .glow-line {
-  width: calc(100% - var(--container-offset) + var(--glow-outset-double));
-  height: calc(100% - var(--container-offset) + var(--glow-outset-double));
-  x: calc((var(--container-offset) / 2) - var(--glow-outset));
-  y: calc((var(--container-offset) / 2) - var(--glow-outset));
+  /* x, y, width, height and rx are set in script.js (sizeGlow) so the line
+     runs just outside the pill's outline in every browser. */
   fill: transparent;
   stroke: black;
   stroke-width: 5px;
@@ -338,6 +336,9 @@ a { color: inherit; text-decoration: none; }
   background-clip: text;
   text-shadow: 0 0 30px rgba(253,214,13,0.15);
   overflow: hidden;
+  /* Room above the caps so accents (Ñ, Á) are not clipped by overflow/background-clip */
+  padding-top: 0.16em;
+  margin-top: -0.16em;
   transform: translateX(0);
   will-change: transform;
   transition: transform 0.05s ease-out;
@@ -1942,3 +1943,8 @@ body.light-theme .cs-nav { background: rgba(248,243,234,0.95); border-color: rgb
 body.light-theme .modal-gallery img { border-color: rgba(22,20,16,0.12); }
 body.light-theme .modal-gallery figcaption { color: rgba(22,20,16,0.6); }
 body.light-theme .modal-stat { border-color: rgba(22,20,16,0.12); }
+
+/* Spanish hero: DISEÑADOR / GRÁFICO need taller lines so the tilde and accent clear the line above */
+html[lang="es"] .hero-title {
+  line-height: 1.04;
+}
