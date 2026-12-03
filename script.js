@@ -498,7 +498,7 @@ const enToEs = {
   'Resume': 'Résumé',
   'View Resume': 'Ver Résumé',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
-  "Intentional and strategic by nature, I am an Interactive Graphic Designer who blends the craftsmanship of high-pressure culinary leadership with UI/UX design, web design, and visual communication to create refined menus, promotions, branding, and websites for the hospitality industry, work that's as functional as it is tasteful.": 'Intencional y estratégico por naturaleza, soy un Diseñador Gráfico Interactivo que combina el oficio del liderazgo culinario bajo presión con el diseño UI/UX, el diseño web y la comunicación visual para crear menús, promociones, branding y sitios web refinados para la industria de la hospitalidad: trabajo tan funcional como de buen gusto.',
+  "I'm an Interactive Graphic Designer and former Chef de Cuisine. I create branding, menus, promotions and websites for the hospitality industry.": 'Soy Diseñador Gráfico Interactivo y ex Chef de Cuisine. Creo branding, menús, promociones y sitios web para la industria de la hospitalidad.',
   'Selected Work': 'Trabajos Seleccionados',
   'Featured Case Study': 'Caso de Estudio Destacado',
   "High-impact packaging design for Zen's Bolt Energy Drink, focused on shelf impact through bold graphics and strategic use of color and typography.": 'Diseño de empaque de alto impacto para la bebida energética Zen\'s Bolt, enfocado en destacar en el estante con gráficos audaces y un uso estratégico del color y la tipografía.',
