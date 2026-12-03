@@ -15,6 +15,36 @@ function saveSetting(key, value) {
 }
 
 // ==================== GLOW BUTTONS (same effect as home page) ====================
+// Sizes the glow outline in real pixels so the moving highlight traces the
+// OUTSIDE of each pill (matches sizeGlow in script.js).
+const GLOW_OFFSET = 100; // matches --container-offset in style.css
+const GLOW_OUTSET = 5;   // gap between the button edge and the travelling line
+
+function sizeGlow(button) {
+  const w = button.offsetWidth;
+  const h = button.offsetHeight;
+  if (!w || !h) return;
+  const style = getComputedStyle(button);
+  const radius = parseFloat(style.borderTopLeftRadius) || 0;
+  const borderLeft = parseFloat(style.borderLeftWidth) || 0;
+  const borderTop = parseFloat(style.borderTopWidth) || 0;
+  const rw = w + GLOW_OUTSET * 2;
+  const rh = h + GLOW_OUTSET * 2;
+  const rx = Math.min(radius + GLOW_OUTSET, rh / 2, rw / 2);
+  qsa('rect', button).forEach(rect => {
+    rect.setAttribute('x', GLOW_OFFSET / 2 - GLOW_OUTSET - borderLeft);
+    rect.setAttribute('y', GLOW_OFFSET / 2 - GLOW_OUTSET - borderTop);
+    rect.setAttribute('width', rw);
+    rect.setAttribute('height', rh);
+    rect.setAttribute('rx', rx);
+    rect.setAttribute('ry', rx);
+  });
+}
+
+const glowResizeObserver = 'ResizeObserver' in window
+  ? new ResizeObserver(entries => entries.forEach(entry => sizeGlow(entry.target)))
+  : null;
+
 function enhanceGlowButtons(ctx = document) {
   qsa('.btn-primary, .btn-secondary', ctx).forEach(button => {
     button.classList.add('glow');
@@ -26,8 +56,8 @@ function enhanceGlowButtons(ctx = document) {
         </svg>
       `);
     }
-    const rx = getComputedStyle(button).borderRadius;
-    qsa('rect', button).forEach(rect => rect.setAttribute('rx', rx));
+    sizeGlow(button);
+    glowResizeObserver?.observe(button);
   });
 }
 enhanceGlowButtons();

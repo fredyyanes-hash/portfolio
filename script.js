@@ -493,6 +493,8 @@ const enToEs = {
   'About': 'Acerca',
   'Projects': 'Proyectos',
   'Contact': 'Contacto',
+  'Resume': 'Currículum',
+  'View Resume': 'Ver Currículum',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
   "Intentional and strategic by nature, I am an Interactive Graphic Designer who blends the craftsmanship of high-pressure culinary leadership with UI/UX design, web design, and visual communication to create refined menus, promotions, branding, and websites for the hospitality industry, work that's as functional as it is tasteful.": 'Intencional y estratégico por naturaleza, soy un Diseñador Gráfico Interactivo que combina el oficio del liderazgo culinario bajo presión con el diseño UI/UX, el diseño web y la comunicación visual para crear menús, promociones, branding y sitios web refinados para la industria de la hospitalidad: trabajo tan funcional como de buen gusto.',
   'Selected Work': 'Trabajos Seleccionados',

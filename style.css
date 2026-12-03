@@ -2055,3 +2055,47 @@ body.light-theme .view-project-link { color: #8a6a00; }
   .hero-section::before,
   .scroll-line::after { animation: none; }
 }
+
+/* ============================================================
+   RESUME PAGE (/resume/)
+   Reuses the case study page layout.
+   ============================================================ */
+.rs-role { font-size: 1rem !important; font-weight: 600; color: var(--accent) !important; margin: -0.25rem 0 0.35rem; letter-spacing: 0.02em; }
+.rs-focus { font-size: 0.875rem !important; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.75rem; }
+.rs-downloads { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.rs-note { font-size: 0.8125rem !important; margin-top: 0.75rem; max-width: 560px; opacity: 0.8; }
+.rs-open { margin: 2rem 0; }
+.rs-open-title { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.05rem !important; color: var(--text, inherit); margin-bottom: 0.4rem; }
+.rs-open-text { margin-bottom: 1.1rem; max-width: 600px; }
+.rs-open .cs-actions { margin-top: 0; }
+.rs-dot { width: 10px; height: 10px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 4px rgba(61,220,132,0.18); flex-shrink: 0; }
+.rs-page .rs-profile { margin-bottom: 0; max-width: 680px; }
+.rs-entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; flex-wrap: wrap; }
+.rs-entry-head h3 { margin-bottom: 0.25rem !important; }
+.rs-date { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); white-space: nowrap; }
+.rs-org { font-size: 0.875rem !important; margin-bottom: 0.75rem; }
+.rs-entry .rs-org:last-child { margin-bottom: 0; }
+.rs-entry .detail-list { margin-top: 0; }
+.rs-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.rs-tags .tag { font-size: 0.8125rem; padding: 0.4rem 0.9rem; }
+.rs-subhead { margin-top: 3rem; }
+.rs-highlights h3 { font-size: 1rem !important; }
+.rs-center-actions { justify-content: center; }
+.rs-page .d-grid-2 .d-card + .d-card { margin-top: 0; }
+
+/* About section: resume + contact buttons side by side */
+.about-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.about-actions .about-cta { margin-top: 0; }
+a.nav-link { display: inline-block; line-height: normal; text-decoration: none; }
+a.mobile-link { text-decoration: none; }
+
+@media print {
+  .rs-page .cs-nav, .rs-page .cs-skip, .rs-page .scroll-top-btn, .rs-page .cs-actions, .rs-page .rs-downloads, .rs-page .rs-note, .rs-page .detail-center { display: none !important; }
+  .rs-page, .rs-page.light-theme { background: #fff !important; color: #111 !important; }
+  .rs-page .d-card { background: none !important; border: none !important; padding: 0.4rem 0 !important; box-shadow: none !important; }
+  .rs-page .detail-main section { padding: 0.75rem 0 !important; border: none !important; max-width: none; }
+  .rs-page .detail-main p, .rs-page .detail-main li { color: #222 !important; }
+  .rs-page .detail-main h1, .rs-page .detail-main h2, .rs-page .detail-main h3 { color: #111 !important; }
+  .rs-page .tag { opacity: 1 !important; transform: none !important; animation: none !important; border: none !important; background: none !important; color: #222 !important; padding: 0 0.4rem 0 0 !important; }
+  .rs-page .rs-date, .rs-page .rs-role { color: #7a5c00 !important; }
+}
