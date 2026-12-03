@@ -226,9 +226,8 @@ const moreProjects = [
     title: "Carbonella's Steakhouse",
     description: "Brand identity for Carbonella's, a French-inspired steakhouse in Orlando's Thornton Park. I first designed it in Illustrator for a 2024 vector class assignment and rebuilt it in 2026 with a new logo, two spot colors and 18 branded mockups.",
     category: "Restaurant Branding",
-    image: "images/carbonellas/cover-menu-covers.webp",
-    imageFit: "contain",
-    imageAlt: "Two dark leather menu covers on a cream surface, one closed with the Carbonella's logo hot-stamped in gold foil and one open to a Prix Fixe page",
+    image: "images/carbonellas/cover-moodboard.webp",
+    imageAlt: "The Carbonella's brand mood board: a burgundy panel with the reversed logo, the color palette and Playfair Display and Jost type samples, next to ten mockups including a gold hot-stamped leather menu, a blade sign, a Bourgogne Blanc bottle, business cards, chef coats and aprons",
     details: {
       overview: "Carbonella's is a fictional French-inspired steakhouse in the Thornton Park neighborhood of Orlando, with the tagline \"Steaks · Wine · Friends.\" It began in fall 2024 as Job 01, Restaurant Branding, in my Vector Illustration class (GRA2156): design a pictographic and typographic logo in Illustrator, in spot colors, and carry it onto a menu cover, a coaster or napkin and one more branded item. In 2026 I came back to it for my portfolio, redesigned the logo, set up a full logo system and placed it on 18 pieces, from leather menu covers and a blade sign to business cards, a wine label and chef coats.",
       role: "Brand Designer – I designed the logo and its color and black versions, chose the type and spot colors, designed the menus and wine label, and placed the brand on signage, print, packaging and uniforms in Photoshop mockups.",
@@ -268,31 +267,81 @@ const moreProjects = [
     }
   },
   {
-    title: "80s Retro Poster",
-    description: "Vibrant poster design capturing the nostalgic essence of 1980s aesthetics with neon colors, geometric patterns, and retro-futuristic elements.",
-    category: "Print Design",
-    image: "https://cdn.myportfolio.com/3b674604-b9ac-4701-bc24-d881b2abd8fb/a26b8733-7a1f-4cee-bb00-11f33ec1943c.jpg?h=8010aaefc19af417df2fdd3ff40a597f",
+    title: "AllergyGuard Pro",
+    description: "A mobile app that helps restaurant servers check a guest's allergies against the whole menu, explain each answer and keep a record. A solo UX/UI project for my Advanced Interactive Design II class in fall 2026, from interviews to 51 high-fidelity screens and a clickable prototype.",
+    category: "UI/UX Design",
+    image: "images/allergyguard/cover-phones.webp",
+    imageAlt: "The AllergyGuard Pro app icon and wordmark next to three phone screens: the allergen picker, the results for 54 dishes and a dish detail",
     details: {
-      overview: "A vibrant poster design celebrating 1980s aesthetic with modern design sensibilities, exploring retro-futuristic themes and neon color palettes.",
-      role: "Graphic Designer – Concept development, design execution, and final production preparation for print.",
-      tools: ["Adobe Illustrator", "Adobe Photoshop"],
-      challenge: "Create an authentic 80s aesthetic that feels nostalgic yet fresh for modern audiences.",
-      solution: "Incorporated signature 80s elements: neon gradients, geometric grids, chrome effects, and period-appropriate typography.",
-      outcome: "A finished, print-ready poster built from the visual language of the 1980s. It pushed me to study a period style closely before reworking it.",
+      overview: "AllergyGuard Pro is a mobile app for restaurant staff, with the tagline \"Allergy checks at the speed of service.\" When a guest names a food allergy, the server confirms it, taps the allergens, and the app checks every dish and sub-recipe on the menu. Each dish comes back Safe, Modify, Unsafe or Unverified, with the reason and the exact ingredient path, and the server logs a consult so the restaurant has a record of what the guest was told. It was the Freelance Job project in my Advanced Interactive Design II class in fall 2026, for AllergyGuard Technologies, a fictional food-safety startup in Orlando from the class brief. The sample restaurant, Harbor & Vine, is fictional too.",
+      role: "UX/UI Designer (solo) – I did the research and interviews, the information architecture, wireframes, visual identity and design system, 51 high-fidelity screens for iPhone and an interactive Figma prototype with 7 flows.",
+      tools: ["Figma", "Figma Make", "Adobe Photoshop", "Adobe Stock", "Phosphor Icons"],
+      challenge: "During a busy service, a server has seconds to tell a guest which dishes are safe. The answer lives in a binder, sub-recipes, supplier labels and one chef's memory. Hidden sources like stocks, butters and oils get missed, and nothing records what the guest was told. It matters: about 1 in 10 U.S. adults has a food allergy (FARE; Gupta et al., 2019), and in a CDC study of 278 restaurants only 33% of servers had any food allergy training (Radke et al., 2017).",
+      solution: "Servers are the primary users, and chefs and managers review what the app can't confirm. Every status pairs an icon, a word and a color, never color alone, and Unverified adds a dashed border so it reads even in grayscale. Each flagged dish shows the path, not just the verdict, like Tilefish › Seafood velouté › Shrimp stock, with the allergen marked in highlighter yellow. Unverified dishes go to a chef, with a script for the server to tell the guest, and every consult saves the table, seat, allergens, dishes, staff and time, then locks.",
+      processTitle: "From the Guest's Question to a Saved Record",
+      stats: [
+        { value: "5", label: "interviews with kitchen staff" },
+        { value: "18", label: "secondary sources, from the CDC and FDA to FARE" },
+        { value: "48 → 51", label: "grayscale wireframes to high-fidelity screens" },
+        { value: "7", label: "clickable flows in the Figma prototype" }
+      ],
+      updates: [
+        { title: "Researched the problem", text: "I interviewed 5 kitchen staff, from an executive chef to a line cook, and read 18 secondary sources. A menu analysis of the client's 14 sample dishes showed that reading one dish's notes takes about 33 seconds before any cross-checking, and that 6 of the 14 share one chicken stock. I also audited 5 tools and practices, from the paper binder to Toast KDS, and none of them records the answer given to the guest." },
+        { title: "Defined who it's for", text: "Eight insights shaped the product, among them: speed is safety, trust needs a reason, and no record means no defense. My primary persona is Maya Torres, a server who says \"I can't tell a guest 'I think it's fine'\". She is a composite built from the research, not a real participant. The goals were a full check in 3 taps or fewer and under 30 seconds, a reason for every flag and no guessing." },
+        { title: "Mapped the structure", text: "I made a sitemap, a content outline and 3 user flows, then drew 48 grayscale wireframes. The app settled on five tabs: Service, Check, Consults, Menu and Profile. The main flow runs from Service to Allergens, Results, Dish detail and a saved consult, with error paths for missing fields, a check that didn't finish and an Unverified dish." },
+        { title: "Cut the scope (Oct 15)", text: "After instructor feedback that the first plan was too big, I made servers the primary user, cut features like AI ingredient review, dark mode and camera label scanning, and started the main flow after the server confirms the allergens with the guest. Spanish moved into Profile." },
+        { title: "Rebranded from amber to teal (Nov 7)", text: "The first visual direction was amber. I rebuilt the palette around teal (#0E7490), moved Modify from amber to violet so it could never be mistaken for a warning, and kept yellow only as a highlighter for allergens. The mark is a shield with a check on a teal app icon, set with Inter and DM Mono." },
+        { title: "Reworked it after review (Nov 19)", text: "My instructor's note was that \"much of the app appears similar to a low-fidelity wireframe.\" I added teal header bands, solid status chips, tinted summary tiles, a status-colored edge on each dish card, icon tiles on menu rows, back links on Menu and Consults and a profile photo, and set 12 px as the minimum text size everywhere." },
+        { title: "Planned the usability test", text: "I wrote a test plan for 3 participants, 2 servers and 1 sous chef, covering the check, explain, Unverified, log, search and settings tasks. The sessions haven't been run yet, so this case study reports no test results." }
+      ],
+      gallery: [
+        { src: "images/allergyguard/welcome-in-hand.webp", alt: "A smiling server in a white apron holds up a phone showing the AllergyGuard Pro welcome screen, with the shield app icon, the line Every allergy answer, in seconds, and a Get started button", caption: "The Welcome screen in a Photoshop device mockup." },
+        { src: "images/allergyguard/allergy-check-flow.webp", alt: "Five phone screens in a row: the Service home with a New allergy check button, the allergen picker with Sesame and Shellfish selected, results for 54 dishes split into Unsafe, Unverified, Modify and Safe, the dish detail for Coriander Scented Red Snapper, and a Consult saved confirmation for Table 12, Seat 3", caption: "The main flow, from the guest's question to a saved record." },
+        { src: "images/allergyguard/key-screens.webp", alt: "Four phone screens: the Menu searched by dish or ingredient, tonight's Consults by table and seat, the Profile with account and preferences, and Accessibility settings with English or Spanish, text size, bold text and reduce motion", caption: "The Menu, Consults, Profile and Accessibility screens." },
+        { src: "images/allergyguard/wireframes-to-hifi.webp", alt: "Three pairs of phone screens, each a grayscale wireframe next to its final teal version: the allergen picker, the results list and the dish detail", caption: "Grayscale wireframes next to the final screens." },
+        { src: "images/allergyguard/design-system.webp", alt: "The AllergyGuard Pro design system: teal primary colors, a yellow highlighter, ink and background swatches, the Safe, Modify, Unsafe and Unverified status colors and chips, accessibility rules, the shield app icon and wordmark, and Inter and DM Mono type samples", caption: "The color palette, status chips, type and app icon." },
+        { src: "images/allergyguard/instructor-review-iteration.webp", alt: "Before and after versions of the Results and Menu screens after the instructor review: the after versions add teal header bands, solid status chips, a colored edge on each dish card and icon tiles on menu rows", caption: "Results and Menu, before and after my instructor's review." }
+      ],
+      outcome: "A class brief became an app that answers a guest's allergy question for every dish on the menu, with a reason the server can repeat and a record the restaurant can stand behind. Working solo from interviews to prototype taught me to cut scope early and design for the floor, with gloves, glare and noise in mind, and the instructor review showed me that a clear structure only feels finished once color and hierarchy do the work at a glance.",
     }
   },
   {
-    title: "Nacho Daddys Taqueria",
-    description: "Modern and sleek branding for a vibrant taqueria, capturing the essence of Mexican cuisine with contemporary design elements.",
-    category: "Branding",
-    image: "https://cdn.myportfolio.com/3b674604-b9ac-4701-bc24-d881b2abd8fb/758981ee-c284-410a-ab32-8bc839084cfc_rw_1920.png?h=da6e1a38fae8548ec6084a90a1c13ed0",
+    title: "Nacho Daddy's Taqueria",
+    description: "Logo redesign and brand kit for Nacho Daddy's, a Tex-Mex food truck in Orlando. I first designed the badge in 2023 for my Graphic Design Essentials class and rebuilt it in 2026 as a full-color logo system with stationery, a truck wrap and apparel.",
+    category: "Restaurant Branding",
+    image: "images/nachodaddys/cover-truck-mockup.webp",
+    imageAlt: "A black Nacho Daddy's food truck parked on a brick plaza at dusk, wrapped with lime and gold brush strokes, the color mascot badge on the side, the words Tex-Mex Taqueria, Orlando, FL and nachodaddys.com",
     details: {
-      overview: "Complete brand identity development for Nacho Daddy's Taqueria, a modern Mexican restaurant concept including logo, color palette, menu design, and branded collateral.",
-      role: "Brand Designer – Developed complete visual identity system including logo, color palette, typography, and brand guidelines.",
-      tools: ["Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"],
-      challenge: "Create a brand identity that honors authentic Mexican food culture while appealing to modern urban audiences.",
-      solution: "Bold, playful visual identity with vibrant colors inspired by Mexican culture, custom logotype, patterns, and a flexible system across digital and physical touchpoints.",
-      outcome: "A brand identity for a restaurant concept, from the logo to the color palette and collateral. It was practice in building a system that works across a menu, a sign and a screen.",
+      overview: "Nacho Daddy's Taqueria is a fictional Tex-Mex food truck in Orlando, Florida, from a class brief. I first designed its logo in spring 2023 in my Graphic Design Essentials class: a black-and-white chef mascot with a mustache, holding a taco and a spatula inside a yellow-green ring. In 2026 I came back to it for my portfolio and turned it into a full-color logo system with a brand kit, a stationery set, a truck wrap and apparel mockups.",
+      role: "Brand Designer – I redesigned the logo, built the logo system and brand kit, chose the colors and type, and placed the brand on stationery, a food truck and apparel in Illustrator and Photoshop.",
+      tools: ["Adobe Illustrator", "Adobe Photoshop", "Adobe Stock"],
+      challenge: "The 2023 badge had a strong character, but it didn't hold up. It was black and white, the ring type was uneven, the circles were slightly oval, and the fine detail got lost at small sizes. Early versions even misspelled the name as \"NACHOS DADDY'S.\" A food truck brand has to read from across the street and still work as a small social icon or a browser favicon.",
+      solution: "I kept what worked: the chef, the lone star on the apron, the taco and spatula, the round badge and the mustache. The mascot is now in full color, with white hair and beard, a black shirt and a white apron, inside a true circle with a lime ring, ring type in 8-Heavy and a brush \"Taqueria\" banner. The palette is Charcoal #231F20, Lime #D7E271, Sunny Yellow #F9EC31, Taco Gold #F9B608, Chili Red #DC1113 and Cream #FCF1D9, with Helvetica Neue for body text.",
+      processTitle: "From Class Badge to Food Truck Brand",
+      stats: [
+        { value: "2023 → 2026", label: "from class logo to portfolio redesign" },
+        { value: "8", label: "colorways explored, then set aside" },
+        { value: "6", label: "logo files, from the badge to a taco favicon" },
+        { value: "6", label: "brand colors, from Charcoal to Cream" }
+      ],
+      updates: [
+        { title: "Reviewed the 2023 logo", text: "I put the original badge next to new color versions and listed what to keep and what to change. I kept the chef concept, the lone star, the taco and spatula and the badge format. I changed the uneven arc type, the oval circles and the detail that was too fine to read at small sizes." },
+        { title: "Tried eight colorways", text: "I tested eight true-circle versions, from Lone Star navy and Chile Rojo red to Rosa Mexicano pink, each with a different ring font, plus four favicon ideas. I set them all aside and went back to the lime and yellow badge, now with a black shirt, a yellow star and the original 8-Heavy ring type." },
+        { title: "Built the logo system", text: "The final set has a primary badge in color, a one-color black badge, a horizontal logo in color and in black with the name over a lime brush banner, a mascot head icon and a taco favicon. For the favicon I took the taco from the mascot's hand and turned it into a vector, so even the smallest mark comes from the logo." },
+        { title: "Made a brand kit", text: "One sheet holds the primary logo with its clear space rules, the logo variations, the six colors with hex values, the type, and applications from social avatars to favicons at 48, 32 and 16 pixels." },
+        { title: "Rebranded a stationery set", text: "I licensed a vector stationery mockup from Adobe Stock and rebranded it in Illustrator: a folder, letterhead, envelopes, business cards for the owner, a notebook, an ID badge, a phone case, pencils, glasses, a USB drive and round stickers with the badge, the head icon and the taco favicon. The contact details come from the class brief." },
+        { title: "Wrapped the truck", text: "For the truck I designed street-style wrap graphics: lime and gold brush strokes, paint splatter, the badge on the side, a Find Us panel with the head icon and the handle @nachodaddys, and the web address on a lime brush stroke. Then I placed them on a food truck mockup." },
+        { title: "Put it on apparel", text: "In Photoshop I printed the badge on a cap and a T-shirt, smaller on the cap and larger on the shirt, using blend modes and a displacement map so the print follows the folds and texture of the fabric." }
+      ],
+      gallery: [
+        { src: "images/nachodaddys/before-after.webp", alt: "Two versions of the Nacho Daddy's badge side by side: on the left, the 2023 logo with a black-and-white chef mascot in a yellow-green ring with thin ring type; on the right, the 2026 logo with a full-color mascot, bold 8-Heavy ring type and a brush Taqueria banner", caption: "Left: the logo in 2023. Right: the 2026 redesign." },
+        { src: "images/nachodaddys/brand-kit.webp", alt: "The Nacho Daddy's brand kit: a header with the badge, the horizontal logo and the line Tex-Mex Taqueria, Orlando, FL, then the primary logo with clear space notes, logo variations, six color swatches from Charcoal to Cream, 8-Heavy and Helvetica Neue type samples, and applications", caption: "The brand kit: logos, colors, type and applications." },
+        { src: "images/nachodaddys/truck-wrap-graphics.webp", alt: "The truck wrap graphics laid out flat: the color badge, a black banner reading Tex-Mex Taqueria, Orlando, FL, a gold Find Us panel with the head icon and @nachodaddys, a lime brush stroke with nachodaddys.com, gold brush strokes and paint splatter", caption: "The wrap graphics before they went on the truck." },
+        { src: "images/nachodaddys/stationery-set.webp", alt: "The Nacho Daddy's stationery set on a tan background: a folder, letterhead, envelopes, a phone case, an ID badge, a spiral notebook with the badge, business cards for Sean O'Brian, glasses, a USB drive, pencils and round stickers with the badge, head icon and taco favicon", caption: "The stationery set. The contact details come from the class brief." },
+        { src: "images/nachodaddys/cap-and-shirt.webp", alt: "A bearded man adjusting a black cap with a small Nacho Daddy's badge on the front, wearing a black T-shirt with a larger badge printed on the chest", caption: "The badge on a cap and a T-shirt.", size: "poster" },
+        { src: "images/nachodaddys/colorway-explorations.webp", alt: "Eight colorways of the Nacho Daddy's badge in navy, red, orange, blue, green, black, pink and brown rings, each with a different font, and four favicon ideas: two mascot heads, an ND monogram and a lone star", caption: "Eight colorways and four favicon ideas I explored and set aside.", size: "small" }
+      ],
+      outcome: "A black-and-white class logo became a food truck brand that works from the side of a truck to a 16-pixel favicon. Coming back to it three years later taught me to keep what a logo already does well, like its character and its badge shape, and fix what holds it back, like the type, the shape and how it reads at small sizes.",
     }
   },
   {
@@ -352,10 +401,41 @@ const moreProjects = [
 function qs(sel, ctx = document) { return ctx.querySelector(sel); }
 function qsa(sel, ctx = document) { return [...ctx.querySelectorAll(sel)]; }
 
+// Sizes the glow outline in real pixels so the moving highlight traces the
+// OUTSIDE of each pill (SVG attributes work in every browser, including Safari).
+const GLOW_OFFSET = 100; // matches --container-offset in style.css
+const GLOW_OUTSET = 5;   // gap between the button edge and the travelling line
+
+function sizeGlow(button) {
+  const w = button.offsetWidth;
+  const h = button.offsetHeight;
+  if (!w || !h) return;
+  const style = getComputedStyle(button);
+  const radius = parseFloat(style.borderTopLeftRadius) || 0;
+  // The SVG is positioned from the padding edge, so step back over the border.
+  const borderLeft = parseFloat(style.borderLeftWidth) || 0;
+  const borderTop = parseFloat(style.borderTopWidth) || 0;
+  const rw = w + GLOW_OUTSET * 2;
+  const rh = h + GLOW_OUTSET * 2;
+  const rx = Math.min(radius + GLOW_OUTSET, rh / 2, rw / 2);
+  qsa('rect', button).forEach(rect => {
+    rect.setAttribute('x', GLOW_OFFSET / 2 - GLOW_OUTSET - borderLeft);
+    rect.setAttribute('y', GLOW_OFFSET / 2 - GLOW_OUTSET - borderTop);
+    rect.setAttribute('width', rw);
+    rect.setAttribute('height', rh);
+    rect.setAttribute('rx', rx);
+    rect.setAttribute('ry', rx);
+  });
+}
+
+const glowResizeObserver = 'ResizeObserver' in window
+  ? new ResizeObserver(entries => entries.forEach(entry => sizeGlow(entry.target)))
+  : null;
+
 function setGlowEffectRx(ctx = document) {
   qsa('.glow', ctx).forEach(element => {
-    const rx = getComputedStyle(element).borderRadius;
-    qsa('rect', element).forEach(rect => rect.setAttribute('rx', rx));
+    sizeGlow(element);
+    glowResizeObserver?.observe(element);
   });
 }
 
@@ -416,6 +496,16 @@ const enToEs = {
   'Resume': 'Currículum',
   'View Resume': 'Ver Currículum',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
+  "Intentional and strategic by nature, I am an Interactive Graphic Designer who blends the craftsmanship of high-pressure culinary leadership with UI/UX design, web design, and visual communication to create refined menus, promotions, branding, and websites for the hospitality industry, work that's as functional as it is tasteful.": 'Intencional y estratégico por naturaleza, soy un Diseñador Gráfico Interactivo que combina el oficio del liderazgo culinario bajo presión con el diseño UI/UX, el diseño web y la comunicación visual para crear menús, promociones, branding y sitios web refinados para la industria de la hospitalidad: trabajo tan funcional como de buen gusto.',
+  'Selected Work': 'Trabajos Seleccionados',
+  'Featured Case Study': 'Caso de Estudio Destacado',
+  "High-impact packaging design for Zen's Bolt Energy Drink, focused on shelf impact through bold graphics and strategic use of color and typography.": 'Diseño de empaque de alto impacto para la bebida energética Zen\'s Bolt, enfocado en destacar en el estante con gráficos audaces y un uso estratégico del color y la tipografía.',
+  'Packaging Designer – Concept development, graphic design, illustration, and production-ready package artwork.': 'Diseñador de Empaque: desarrollo del concepto, diseño gráfico, ilustración y artes finales listos para producción.',
+  '3D Mockup Tools': 'Herramientas de Mockup 3D',
+  'Break through in the competitive energy drink category with packaging that captures attention and communicates energy and performance.': 'Destacar en la competida categoría de bebidas energéticas con un empaque que capte la atención y comunique energía y rendimiento.',
+  'Electrifying graphics with lightning bolt motifs, explosive color combinations, aggressive typography, and dynamic angles.': 'Gráficos eléctricos con motivos de rayos, combinaciones de color explosivas, tipografía agresiva y ángulos dinámicos.',
+  'from class assignment to portfolio piece': 'de tarea de clase a pieza de portafolio',
+  'One project fully documented from problem to solution.': 'Un proyecto documentado por completo, del problema a la solución.',
   'GRAPHIC': 'DISEÑADOR',
   'DESIGNER': 'GRÁFICO',
   'From fine dining kitchens to digital interfaces — I bring the same precision, systems thinking, and obsession with craft to every brief.': 'De cocinas de alta gastronomía a interfaces digitales: llevo la misma precisión, pensamiento de sistemas y obsesión por el oficio a cada proyecto.',
@@ -477,9 +567,38 @@ const enToEs = {
   'Restaurant Branding': 'Branding de Restaurante',
   'Product Packaging': 'Empaque de Producto',
   'Comprehensive promotional campaign for a romantic comedy film featuring vibrant poster design, social media ads, and billboard campaign.': 'Campaña promocional integral para una comedia romántica con pósters vibrantes, anuncios para redes sociales y vallas publicitarias.',
-  'Vibrant poster design capturing the nostalgic essence of 1980s aesthetics with neon colors, geometric patterns, and retro-futuristic elements.': 'Póster vibrante que captura la nostalgia de los años 80 con colores neón, patrones geométricos y elementos retrofuturistas.',
-  'Modern and sleek branding for a vibrant taqueria, capturing the essence of Mexican cuisine with contemporary design elements.': 'Branding moderno y pulido para una taquería vibrante, capturando la esencia de la cocina mexicana con elementos contemporáneos.',
   'Bold energy drink packaging with electrifying graphics, dynamic typography, and vibrant color scheme designed to capture attention.': 'Empaque audaz para bebida energética con gráficos eléctricos, tipografía dinámica y colores vibrantes diseñados para llamar la atención.',
+  "Logo redesign and brand kit for Nacho Daddy's, a Tex-Mex food truck in Orlando. I first designed the badge in 2023 for my Graphic Design Essentials class and rebuilt it in 2026 as a full-color logo system with stationery, a truck wrap and apparel.": "Rediseño de logo y kit de marca para Nacho Daddy's, un food truck Tex-Mex en Orlando. Diseñé la insignia en 2023 para mi clase de Graphic Design Essentials y la reconstruí en 2026 como un sistema de logos a todo color, con papelería, rotulación del camión y ropa.",
+  "Nacho Daddy's Taqueria is a fictional Tex-Mex food truck in Orlando, Florida, from a class brief. I first designed its logo in spring 2023 in my Graphic Design Essentials class: a black-and-white chef mascot with a mustache, holding a taco and a spatula inside a yellow-green ring. In 2026 I came back to it for my portfolio and turned it into a full-color logo system with a brand kit, a stationery set, a truck wrap and apparel mockups.": "Nacho Daddy's Taqueria es un food truck Tex-Mex ficticio en Orlando, Florida, de un brief de clase. Diseñé su logo en la primavera de 2023 en mi clase de Graphic Design Essentials: una mascota de chef en blanco y negro con bigote, que sostiene un taco y una espátula dentro de un anillo amarillo verdoso. En 2026 volví a él para mi portafolio y lo convertí en un sistema de logos a todo color con kit de marca, papelería, rotulación del camión y mockups de ropa.",
+  "Brand Designer – I redesigned the logo, built the logo system and brand kit, chose the colors and type, and placed the brand on stationery, a food truck and apparel in Illustrator and Photoshop.": "Diseñador de Marca – Rediseñé el logo, armé el sistema de logos y el kit de marca, elegí los colores y la tipografía, y apliqué la marca en papelería, un food truck y ropa en Illustrator y Photoshop.",
+  "The 2023 badge had a strong character, but it didn't hold up. It was black and white, the ring type was uneven, the circles were slightly oval, and the fine detail got lost at small sizes. Early versions even misspelled the name as \"NACHOS DADDY'S.\" A food truck brand has to read from across the street and still work as a small social icon or a browser favicon.": "La insignia de 2023 tenía un personaje fuerte, pero no funcionaba del todo. Era en blanco y negro, el texto del anillo era desigual, los círculos eran algo ovalados y el detalle fino se perdía en tamaños pequeños. Las primeras versiones incluso escribían mal el nombre como \"NACHOS DADDY'S.\" La marca de un food truck tiene que leerse desde el otro lado de la calle y seguir funcionando como un ícono pequeño en redes o como favicon del navegador.",
+  "I kept what worked: the chef, the lone star on the apron, the taco and spatula, the round badge and the mustache. The mascot is now in full color, with white hair and beard, a black shirt and a white apron, inside a true circle with a lime ring, ring type in 8-Heavy and a brush \"Taqueria\" banner. The palette is Charcoal #231F20, Lime #D7E271, Sunny Yellow #F9EC31, Taco Gold #F9B608, Chili Red #DC1113 and Cream #FCF1D9, with Helvetica Neue for body text.": "Mantuve lo que funcionaba: el chef, la estrella solitaria en el delantal, el taco y la espátula, la insignia redonda y el bigote. La mascota ahora es a todo color, con cabello y barba blancos, camisa negra y delantal blanco, dentro de un círculo perfecto con anillo lima, texto del anillo en 8-Heavy y una banda de pincel con \"Taqueria\". La paleta es Charcoal #231F20, Lime #D7E271, Sunny Yellow #F9EC31, Taco Gold #F9B608, Chili Red #DC1113 y Cream #FCF1D9, con Helvetica Neue para el texto.",
+  "From Class Badge to Food Truck Brand": "De la insignia de clase a la marca del food truck",
+  "from class logo to portfolio redesign": "del logo de clase al rediseño para el portafolio",
+  "colorways explored, then set aside": "combinaciones de color exploradas y descartadas",
+  "logo files, from the badge to a taco favicon": "archivos de logo, de la insignia al favicon del taco",
+  "brand colors, from Charcoal to Cream": "colores de marca, de Charcoal a Cream",
+  "Reviewed the 2023 logo": "Revisé el logo de 2023",
+  "I put the original badge next to new color versions and listed what to keep and what to change. I kept the chef concept, the lone star, the taco and spatula and the badge format. I changed the uneven arc type, the oval circles and the detail that was too fine to read at small sizes.": "Puse la insignia original junto a nuevas versiones a color y anoté qué mantener y qué cambiar. Mantuve el concepto del chef, la estrella solitaria, el taco y la espátula y el formato de insignia. Cambié el texto en arco desigual, los círculos ovalados y el detalle demasiado fino para leerse en tamaños pequeños.",
+  "Tried eight colorways": "Probé ocho combinaciones de color",
+  "I tested eight true-circle versions, from Lone Star navy and Chile Rojo red to Rosa Mexicano pink, each with a different ring font, plus four favicon ideas. I set them all aside and went back to the lime and yellow badge, now with a black shirt, a yellow star and the original 8-Heavy ring type.": "Probé ocho versiones en círculo perfecto, del azul marino Lone Star y el rojo Chile Rojo al rosa Rosa Mexicano, cada una con otra fuente en el anillo, más cuatro ideas de favicon. Las descarté todas y volví a la insignia lima y amarilla, ahora con camisa negra, estrella amarilla y el texto original en 8-Heavy.",
+  "Built the logo system": "Armé el sistema de logos",
+  "The final set has a primary badge in color, a one-color black badge, a horizontal logo in color and in black with the name over a lime brush banner, a mascot head icon and a taco favicon. For the favicon I took the taco from the mascot's hand and turned it into a vector, so even the smallest mark comes from the logo.": "El conjunto final tiene una insignia principal a color, una insignia negra a una tinta, un logo horizontal a color y en negro con el nombre sobre una banda de pincel lima, un ícono con la cabeza de la mascota y un favicon de taco. Para el favicon tomé el taco de la mano de la mascota y lo convertí en vector, así hasta la marca más pequeña sale del logo.",
+  "Made a brand kit": "Hice un kit de marca",
+  "One sheet holds the primary logo with its clear space rules, the logo variations, the six colors with hex values, the type, and applications from social avatars to favicons at 48, 32 and 16 pixels.": "Una sola hoja reúne el logo principal con sus reglas de espacio libre, las variaciones del logo, los seis colores con sus valores hex, la tipografía y aplicaciones desde avatares para redes hasta favicons de 48, 32 y 16 píxeles.",
+  "Rebranded a stationery set": "Rediseñé un set de papelería",
+  "I licensed a vector stationery mockup from Adobe Stock and rebranded it in Illustrator: a folder, letterhead, envelopes, business cards for the owner, a notebook, an ID badge, a phone case, pencils, glasses, a USB drive and round stickers with the badge, the head icon and the taco favicon. The contact details come from the class brief.": "Licencié un mockup vectorial de papelería en Adobe Stock y le apliqué la marca en Illustrator: carpeta, hoja membretada, sobres, tarjetas de presentación para el dueño, libreta, credencial, funda de teléfono, lápices, lentes, una memoria USB y stickers redondos con la insignia, el ícono de la cabeza y el favicon del taco. Los datos de contacto vienen del brief de clase.",
+  "Wrapped the truck": "Rotulé el camión",
+  "For the truck I designed street-style wrap graphics: lime and gold brush strokes, paint splatter, the badge on the side, a Find Us panel with the head icon and the handle @nachodaddys, and the web address on a lime brush stroke. Then I placed them on a food truck mockup.": "Para el camión diseñé gráficos de rotulación de estilo urbano: trazos de pincel lima y dorados, salpicaduras de pintura, la insignia en el costado, un panel Find Us con el ícono de la cabeza y el usuario @nachodaddys, y la dirección web sobre un trazo lima. Luego los coloqué en un mockup de food truck.",
+  "Put it on apparel": "Lo llevé a la ropa",
+  "In Photoshop I printed the badge on a cap and a T-shirt, smaller on the cap and larger on the shirt, using blend modes and a displacement map so the print follows the folds and texture of the fabric.": "En Photoshop estampé la insignia en una gorra y una camiseta, más pequeña en la gorra y más grande en la camiseta, con modos de fusión y un mapa de desplazamiento para que la impresión siga los pliegues y la textura de la tela.",
+  "Left: the logo in 2023. Right: the 2026 redesign.": "Izquierda: el logo en 2023. Derecha: el rediseño de 2026.",
+  "The brand kit: logos, colors, type and applications.": "El kit de marca: logos, colores, tipografía y aplicaciones.",
+  "The wrap graphics before they went on the truck.": "Los gráficos de rotulación antes de pasar al camión.",
+  "The stationery set. The contact details come from the class brief.": "El set de papelería. Los datos de contacto vienen del brief de clase.",
+  "The badge on a cap and a T-shirt.": "La insignia en una gorra y una camiseta.",
+  "Eight colorways and four favicon ideas I explored and set aside.": "Ocho combinaciones de color y cuatro ideas de favicon que exploré y descarté.",
+  "A black-and-white class logo became a food truck brand that works from the side of a truck to a 16-pixel favicon. Coming back to it three years later taught me to keep what a logo already does well, like its character and its badge shape, and fix what holds it back, like the type, the shape and how it reads at small sizes.": "Un logo de clase en blanco y negro se convirtió en la marca de un food truck que funciona desde el costado del camión hasta un favicon de 16 píxeles. Volver a él tres años después me enseñó a mantener lo que un logo ya hace bien, como su personaje y su forma de insignia, y corregir lo que lo frena, como la tipografía, la forma y cómo se lee en tamaños pequeños.",
   'Overview': 'Resumen',
   'My Role': 'Mi Rol',
   'Tools': 'Herramientas',
@@ -639,7 +758,6 @@ Object.assign(enToEs, {
 
 Object.assign(enToEs, {
   'A finished comic cover that carries the look of a film scene into a single printed image. It taught me how much lighting and a limited palette can set the mood of a piece.': 'Una portada de cómic terminada que lleva el estilo de una escena de cine a una sola imagen impresa. Me enseñó cuánto pueden definir el ambiente de una pieza la iluminación y una paleta limitada.',
-  'A finished, print-ready poster built from the visual language of the 1980s. It pushed me to study a period style closely before reworking it.': 'Un póster terminado y listo para imprimir, construido con el lenguaje visual de los años 80. Me llevó a estudiar a fondo el estilo de una época antes de reinterpretarlo.',
   'A brand identity for a restaurant concept, from the logo to the color palette and collateral. It was practice in building a system that works across a menu, a sign and a screen.': 'Una identidad de marca para un concepto de restaurante, desde el logo hasta la paleta de colores y las piezas impresas. Fue práctica para crear un sistema que funcione en un menú, un letrero y una pantalla.',
   'A finished can design for an energy drink concept. It was practice in making a package read from across a store shelf.': 'Un diseño de lata terminado para un concepto de bebida energética. Fue práctica para lograr que un empaque se lea desde el otro lado del pasillo de una tienda.'
 });
@@ -776,7 +894,38 @@ Object.assign(enToEs, {
   "Server aprons in three colors.": "Delantales de mesero en tres colores.",
   "A coaster and a cloth napkin for the table.": "Un posavasos y una servilleta de tela para la mesa.",
   "My 2024 logo development, from a pencil draft to type studies with Bodoni.": "El desarrollo de mi logo en 2024, desde un borrador a lápiz hasta estudios de tipografía con Bodoni.",
-  "A class logo became a restaurant brand that holds up from a coaster to a street sign and from spot ink to gold foil on leather. Coming back to it two years later taught me to judge a logo by where it will live, not only by how it looks on the artboard, and that depth can come from flat color instead of effects.": "Un logo de clase se convirtió en una marca de restaurante que funciona desde un posavasos hasta un letrero en la calle, y desde la tinta directa hasta el foil dorado sobre cuero. Volver a él dos años después me enseñó a juzgar un logo por el lugar donde va a vivir, no solo por cómo se ve en la mesa de trabajo, y que la profundidad puede venir del color plano en lugar de los efectos."
+  "A class logo became a restaurant brand that holds up from a coaster to a street sign and from spot ink to gold foil on leather. Coming back to it two years later taught me to judge a logo by where it will live, not only by how it looks on the artboard, and that depth can come from flat color instead of effects.": "Un logo de clase se convirtió en una marca de restaurante que funciona desde un posavasos hasta un letrero en la calle, y desde la tinta directa hasta el foil dorado sobre cuero. Volver a él dos años después me enseñó a juzgar un logo por el lugar donde va a vivir, no solo por cómo se ve en la mesa de trabajo, y que la profundidad puede venir del color plano en lugar de los efectos.",
+  "A mobile app that helps restaurant servers check a guest's allergies against the whole menu, explain each answer and keep a record. A solo UX/UI project for my Advanced Interactive Design II class in fall 2026, from interviews to 51 high-fidelity screens and a clickable prototype.": "Una app móvil que ayuda a los meseros a revisar las alergias de un cliente contra todo el menú, explicar cada respuesta y guardar un registro. Un proyecto UX/UI individual para mi clase de Advanced Interactive Design II en otoño de 2026, desde entrevistas hasta 51 pantallas de alta fidelidad y un prototipo interactivo.",
+  "AllergyGuard Pro is a mobile app for restaurant staff, with the tagline \"Allergy checks at the speed of service.\" When a guest names a food allergy, the server confirms it, taps the allergens, and the app checks every dish and sub-recipe on the menu. Each dish comes back Safe, Modify, Unsafe or Unverified, with the reason and the exact ingredient path, and the server logs a consult so the restaurant has a record of what the guest was told. It was the Freelance Job project in my Advanced Interactive Design II class in fall 2026, for AllergyGuard Technologies, a fictional food-safety startup in Orlando from the class brief. The sample restaurant, Harbor & Vine, is fictional too.": "AllergyGuard Pro es una app móvil para el personal de restaurantes, con el lema \"Allergy checks at the speed of service\" (revisiones de alergias a la velocidad del servicio). Cuando un cliente menciona una alergia, el mesero la confirma, marca los alérgenos y la app revisa cada plato y sub-receta del menú. Cada plato vuelve como Seguro, Modificar, No seguro o Sin verificar, con la razón y la ruta exacta de ingredientes, y el mesero registra una consulta para que el restaurante tenga constancia de lo que se le dijo al cliente. Fue el proyecto Freelance Job de mi clase de Advanced Interactive Design II en otoño de 2026, para AllergyGuard Technologies, una startup ficticia de seguridad alimentaria en Orlando del brief de la clase. El restaurante de ejemplo, Harbor & Vine, también es ficticio.",
+  "UX/UI Designer (solo) – I did the research and interviews, the information architecture, wireframes, visual identity and design system, 51 high-fidelity screens for iPhone and an interactive Figma prototype with 7 flows.": "Diseñador UX/UI (individual) – Hice la investigación y las entrevistas, la arquitectura de información, los wireframes, la identidad visual y el sistema de diseño, 51 pantallas de alta fidelidad para iPhone y un prototipo interactivo en Figma con 7 flujos.",
+  "During a busy service, a server has seconds to tell a guest which dishes are safe. The answer lives in a binder, sub-recipes, supplier labels and one chef's memory. Hidden sources like stocks, butters and oils get missed, and nothing records what the guest was told. It matters: about 1 in 10 U.S. adults has a food allergy (FARE; Gupta et al., 2019), and in a CDC study of 278 restaurants only 33% of servers had any food allergy training (Radke et al., 2017).": "Durante un servicio lleno, un mesero tiene segundos para decirle a un cliente qué platos son seguros. La respuesta vive en una carpeta, en sub-recetas, en etiquetas de proveedores y en la memoria de un chef. Las fuentes escondidas como fondos, mantequillas y aceites se pasan por alto, y nada registra lo que se le dijo al cliente. Importa: alrededor de 1 de cada 10 adultos en EE. UU. tiene una alergia alimentaria (FARE; Gupta et al., 2019), y en un estudio de los CDC en 278 restaurantes solo el 33% de los meseros tenía alguna capacitación sobre alergias alimentarias (Radke et al., 2017).",
+  "Servers are the primary users, and chefs and managers review what the app can't confirm. Every status pairs an icon, a word and a color, never color alone, and Unverified adds a dashed border so it reads even in grayscale. Each flagged dish shows the path, not just the verdict, like Tilefish › Seafood velouté › Shrimp stock, with the allergen marked in highlighter yellow. Unverified dishes go to a chef, with a script for the server to tell the guest, and every consult saves the table, seat, allergens, dishes, staff and time, then locks.": "Los meseros son los usuarios principales, y los chefs y gerentes revisan lo que la app no puede confirmar. Cada estado combina un ícono, una palabra y un color, nunca solo color, y Sin verificar agrega un borde punteado para que se lea incluso en escala de grises. Cada plato marcado muestra la ruta, no solo el veredicto, como Tilefish › Seafood velouté › Shrimp stock, con el alérgeno marcado en amarillo resaltador. Los platos Sin verificar van a un chef, con un guion para que el mesero le hable al cliente, y cada consulta guarda la mesa, el asiento, los alérgenos, los platos, el personal y la hora, y luego se bloquea.",
+  "From the Guest's Question to a Saved Record": "De la Pregunta del Cliente a un Registro Guardado",
+  "interviews with kitchen staff": "entrevistas con personal de cocina",
+  "secondary sources, from the CDC and FDA to FARE": "fuentes secundarias, desde los CDC y la FDA hasta FARE",
+  "grayscale wireframes to high-fidelity screens": "wireframes en escala de grises a pantallas de alta fidelidad",
+  "clickable flows in the Figma prototype": "flujos interactivos en el prototipo de Figma",
+  "Researched the problem": "Investigué el problema",
+  "I interviewed 5 kitchen staff, from an executive chef to a line cook, and read 18 secondary sources. A menu analysis of the client's 14 sample dishes showed that reading one dish's notes takes about 33 seconds before any cross-checking, and that 6 of the 14 share one chicken stock. I also audited 5 tools and practices, from the paper binder to Toast KDS, and none of them records the answer given to the guest.": "Entrevisté a 5 personas de cocina, desde un chef ejecutivo hasta un cocinero de línea, y leí 18 fuentes secundarias. Un análisis de los 14 platos de ejemplo del cliente mostró que leer las notas de un plato toma unos 33 segundos antes de revisar nada, y que 6 de los 14 comparten un mismo fondo de pollo. También analicé 5 herramientas y prácticas, desde la carpeta de papel hasta Toast KDS, y ninguna registra la respuesta que se le da al cliente.",
+  "Defined who it's for": "Definí para quién es",
+  "Eight insights shaped the product, among them: speed is safety, trust needs a reason, and no record means no defense. My primary persona is Maya Torres, a server who says \"I can't tell a guest 'I think it's fine'\". She is a composite built from the research, not a real participant. The goals were a full check in 3 taps or fewer and under 30 seconds, a reason for every flag and no guessing.": "Ocho hallazgos dieron forma al producto, entre ellos: la velocidad es seguridad, la confianza necesita una razón y sin registro no hay defensa. Mi persona principal es Maya Torres, una mesera que dice \"I can't tell a guest 'I think it's fine'\" (no le puedo decir a un cliente \"creo que está bien\"). Es un personaje compuesto a partir de la investigación, no una participante real. Las metas eran una revisión completa en 3 toques o menos y en menos de 30 segundos, una razón para cada alerta y nada de adivinar.",
+  "Mapped the structure": "Tracé la estructura",
+  "I made a sitemap, a content outline and 3 user flows, then drew 48 grayscale wireframes. The app settled on five tabs: Service, Check, Consults, Menu and Profile. The main flow runs from Service to Allergens, Results, Dish detail and a saved consult, with error paths for missing fields, a check that didn't finish and an Unverified dish.": "Hice un mapa del sitio, un esquema de contenido y 3 flujos de usuario, y luego dibujé 48 wireframes en escala de grises. La app quedó con cinco pestañas: Servicio, Revisar, Consultas, Menú y Perfil. El flujo principal va de Servicio a Alérgenos, Resultados, Detalle del plato y una consulta guardada, con rutas de error para campos vacíos, una revisión que no terminó y un plato Sin verificar.",
+  "Cut the scope (Oct 15)": "Recorté el alcance (15 de octubre)",
+  "After instructor feedback that the first plan was too big, I made servers the primary user, cut features like AI ingredient review, dark mode and camera label scanning, and started the main flow after the server confirms the allergens with the guest. Spanish moved into Profile.": "Después de que mi instructor me dijera que el primer plan era demasiado grande, hice de los meseros el usuario principal, recorté funciones como la revisión de ingredientes con IA, el modo oscuro y el escaneo de etiquetas con la cámara, y empecé el flujo principal después de que el mesero confirma los alérgenos con el cliente. El español pasó a Perfil.",
+  "Rebranded from amber to teal (Nov 7)": "Cambié la marca de ámbar a verde azulado (7 de noviembre)",
+  "The first visual direction was amber. I rebuilt the palette around teal (#0E7490), moved Modify from amber to violet so it could never be mistaken for a warning, and kept yellow only as a highlighter for allergens. The mark is a shield with a check on a teal app icon, set with Inter and DM Mono.": "La primera dirección visual era ámbar. Reconstruí la paleta alrededor del verde azulado (#0E7490), cambié Modificar de ámbar a violeta para que nunca se confundiera con una advertencia y dejé el amarillo solo como resaltador de alérgenos. El símbolo es un escudo con una marca de verificación sobre un ícono de app verde azulado, con Inter y DM Mono.",
+  "Reworked it after review (Nov 19)": "Lo retrabajé después de la revisión (19 de noviembre)",
+  "My instructor's note was that \"much of the app appears similar to a low-fidelity wireframe.\" I added teal header bands, solid status chips, tinted summary tiles, a status-colored edge on each dish card, icon tiles on menu rows, back links on Menu and Consults and a profile photo, and set 12 px as the minimum text size everywhere.": "El comentario de mi instructor fue que \"much of the app appears similar to a low-fidelity wireframe\" (gran parte de la app parece un wireframe de baja fidelidad). Agregué bandas de encabezado en verde azulado, etiquetas de estado sólidas, recuadros de resumen con tinte, un borde del color del estado en cada tarjeta de plato, íconos en las filas del menú, enlaces para volver en Menú y Consultas y una foto de perfil, y fijé 12 px como el tamaño mínimo de texto en todas partes.",
+  "Planned the usability test": "Planifiqué la prueba de usabilidad",
+  "I wrote a test plan for 3 participants, 2 servers and 1 sous chef, covering the check, explain, Unverified, log, search and settings tasks. The sessions haven't been run yet, so this case study reports no test results.": "Escribí un plan de prueba para 3 participantes, 2 meseros y 1 sous chef, con las tareas de revisar, explicar, Sin verificar, registrar, buscar y ajustes. Las sesiones todavía no se han hecho, así que este caso de estudio no reporta resultados de pruebas.",
+  "The Welcome screen in a Photoshop device mockup.": "La pantalla de bienvenida en un mockup de dispositivo hecho en Photoshop.",
+  "The main flow, from the guest's question to a saved record.": "El flujo principal, desde la pregunta del cliente hasta un registro guardado.",
+  "The Menu, Consults, Profile and Accessibility screens.": "Las pantallas de Menú, Consultas, Perfil y Accesibilidad.",
+  "Grayscale wireframes next to the final screens.": "Wireframes en escala de grises junto a las pantallas finales.",
+  "The color palette, status chips, type and app icon.": "La paleta de color, las etiquetas de estado, la tipografía y el ícono de la app.",
+  "Results and Menu, before and after my instructor's review.": "Resultados y Menú, antes y después de la revisión de mi instructor.",
+  "A class brief became an app that answers a guest's allergy question for every dish on the menu, with a reason the server can repeat and a record the restaurant can stand behind. Working solo from interviews to prototype taught me to cut scope early and design for the floor, with gloves, glare and noise in mind, and the instructor review showed me that a clear structure only feels finished once color and hierarchy do the work at a glance.": "Un brief de clase se convirtió en una app que responde la pregunta de un cliente sobre alergias para cada plato del menú, con una razón que el mesero puede repetir y un registro que respalda al restaurante. Trabajar solo desde las entrevistas hasta el prototipo me enseñó a recortar el alcance temprano y a diseñar para la sala, pensando en guantes, reflejos y ruido, y la revisión de mi instructor me mostró que una estructura clara solo se siente terminada cuando el color y la jerarquía hacen el trabajo a primera vista.",
 });
 
 const esToEn = Object.fromEntries(Object.entries(enToEs).map(([en, es]) => [es, en]));
