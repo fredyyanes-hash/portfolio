@@ -401,10 +401,41 @@ const moreProjects = [
 function qs(sel, ctx = document) { return ctx.querySelector(sel); }
 function qsa(sel, ctx = document) { return [...ctx.querySelectorAll(sel)]; }
 
+// Sizes the glow outline in real pixels so the moving highlight traces the
+// OUTSIDE of each pill (SVG attributes work in every browser, including Safari).
+const GLOW_OFFSET = 100; // matches --container-offset in style.css
+const GLOW_OUTSET = 5;   // gap between the button edge and the travelling line
+
+function sizeGlow(button) {
+  const w = button.offsetWidth;
+  const h = button.offsetHeight;
+  if (!w || !h) return;
+  const style = getComputedStyle(button);
+  const radius = parseFloat(style.borderTopLeftRadius) || 0;
+  // The SVG is positioned from the padding edge, so step back over the border.
+  const borderLeft = parseFloat(style.borderLeftWidth) || 0;
+  const borderTop = parseFloat(style.borderTopWidth) || 0;
+  const rw = w + GLOW_OUTSET * 2;
+  const rh = h + GLOW_OUTSET * 2;
+  const rx = Math.min(radius + GLOW_OUTSET, rh / 2, rw / 2);
+  qsa('rect', button).forEach(rect => {
+    rect.setAttribute('x', GLOW_OFFSET / 2 - GLOW_OUTSET - borderLeft);
+    rect.setAttribute('y', GLOW_OFFSET / 2 - GLOW_OUTSET - borderTop);
+    rect.setAttribute('width', rw);
+    rect.setAttribute('height', rh);
+    rect.setAttribute('rx', rx);
+    rect.setAttribute('ry', rx);
+  });
+}
+
+const glowResizeObserver = 'ResizeObserver' in window
+  ? new ResizeObserver(entries => entries.forEach(entry => sizeGlow(entry.target)))
+  : null;
+
 function setGlowEffectRx(ctx = document) {
   qsa('.glow', ctx).forEach(element => {
-    const rx = getComputedStyle(element).borderRadius;
-    qsa('rect', element).forEach(rect => rect.setAttribute('rx', rx));
+    sizeGlow(element);
+    glowResizeObserver?.observe(element);
   });
 }
 
@@ -463,6 +494,16 @@ const enToEs = {
   'Projects': 'Proyectos',
   'Contact': 'Contacto',
   "HI, I'M FREDY J YANES": 'HOLA, SOY FREDY J YANES',
+  "Intentional and strategic by nature, I am an Interactive Graphic Designer who blends the craftsmanship of high-pressure culinary leadership with UI/UX design, web design, and visual communication to create refined menus, promotions, branding, and websites for the hospitality industry, work that's as functional as it is tasteful.": 'Intencional y estratégico por naturaleza, soy un Diseñador Gráfico Interactivo que combina el oficio del liderazgo culinario bajo presión con el diseño UI/UX, el diseño web y la comunicación visual para crear menús, promociones, branding y sitios web refinados para la industria de la hospitalidad: trabajo tan funcional como de buen gusto.',
+  'Selected Work': 'Trabajos Seleccionados',
+  'Featured Case Study': 'Caso de Estudio Destacado',
+  "High-impact packaging design for Zen's Bolt Energy Drink, focused on shelf impact through bold graphics and strategic use of color and typography.": 'Diseño de empaque de alto impacto para la bebida energética Zen\'s Bolt, enfocado en destacar en el estante con gráficos audaces y un uso estratégico del color y la tipografía.',
+  'Packaging Designer – Concept development, graphic design, illustration, and production-ready package artwork.': 'Diseñador de Empaque: desarrollo del concepto, diseño gráfico, ilustración y artes finales listos para producción.',
+  '3D Mockup Tools': 'Herramientas de Mockup 3D',
+  'Break through in the competitive energy drink category with packaging that captures attention and communicates energy and performance.': 'Destacar en la competida categoría de bebidas energéticas con un empaque que capte la atención y comunique energía y rendimiento.',
+  'Electrifying graphics with lightning bolt motifs, explosive color combinations, aggressive typography, and dynamic angles.': 'Gráficos eléctricos con motivos de rayos, combinaciones de color explosivas, tipografía agresiva y ángulos dinámicos.',
+  'from class assignment to portfolio piece': 'de tarea de clase a pieza de portafolio',
+  'One project fully documented from problem to solution.': 'Un proyecto documentado por completo, del problema a la solución.',
   'GRAPHIC': 'DISEÑADOR',
   'DESIGNER': 'GRÁFICO',
   'From fine dining kitchens to digital interfaces — I bring the same precision, systems thinking, and obsession with craft to every brief.': 'De cocinas de alta gastronomía a interfaces digitales: llevo la misma precisión, pensamiento de sistemas y obsesión por el oficio a cada proyecto.',
