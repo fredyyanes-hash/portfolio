@@ -26,7 +26,7 @@ a { color: inherit; text-decoration: none; }
    TYPOGRAPHY
    ============================================================ */
 .section-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(2.75rem, 8vw, 6.5rem);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -161,7 +161,7 @@ a { color: inherit; text-decoration: none; }
 .logo-brand span {
   font-size: 1.5rem; font-weight: 700; letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   color: #f8f7f9;
   transition: font-size 0.35s;
 }
@@ -324,7 +324,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .hero-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(4rem, 10vw, 7rem);
   line-height: 0.9;
   font-weight: 700;
@@ -604,7 +604,7 @@ a { color: inherit; text-decoration: none; }
   padding: 0.3rem 0.85rem; border-radius: 100px;
   font-size: 0.8125rem; font-weight: 500; width: fit-content; color: rgba(248,247,249,0.7);
 }
-.project-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; line-height: 1.2; }
+.project-title { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; line-height: 1.2; }
 .project-desc { color: rgba(248,247,249,0.6); font-size: 0.9375rem; line-height: 1.65; }
 .view-project-link { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9375rem; font-weight: 600; color: #FDD60D; transition: gap 0.25s; }
 .view-project-link:hover { gap: 0.85rem; }
@@ -698,14 +698,14 @@ a { color: inherit; text-decoration: none; }
 .modal-close:hover { background: rgba(255,255,255,0.16); }
 .modal-image { width: 100%; max-height: none; object-fit: contain; }
 .modal-body { padding: 1.75rem 2rem 2rem; }
-.modal-title { font-family: 'Plus Jakarta Sans',sans-serif; font-size: 2rem; font-weight: 700; margin: 1rem 0 0.5rem; }
+.modal-title { font-family: var(--font-display); font-size: 2rem; font-weight: 700; margin: 1rem 0 0.5rem; }
 .modal-desc { color: rgba(248,247,249,0.7); font-size: 1rem; margin-bottom: 1.5rem; line-height: 1.65; }
 .modal-details { color: rgba(248,247,249,0.65); }
 .modal-details h3 { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 0.4rem; color: #f8f7f9; }
 .modal-details p { font-size: 0.9375rem; line-height: 1.65; }
 .modal-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 0.75rem 0 1.25rem; }
 .modal-stat { padding: 0.9rem 0.85rem; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; display: flex; flex-direction: column; gap: 0.3rem; }
-.modal-stat-value { font-family: 'Plus Jakarta Sans',sans-serif; font-size: 1.2rem; font-weight: 700; color: #FDD60D; white-space: nowrap; }
+.modal-stat-value { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: #FDD60D; white-space: nowrap; }
 .modal-stat-label { font-size: 0.8125rem; line-height: 1.4; }
 @media (max-width: 640px) { .modal-stats { grid-template-columns: repeat(2, 1fr); } }
 .modal-updates { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 1rem; }
@@ -746,8 +746,8 @@ a { color: inherit; text-decoration: none; }
 .detail-main { flex: 1; overflow-y: auto; overflow-x: hidden; scroll-behavior: smooth; }
 .detail-main section { max-width: 780px; margin: 0 auto; padding: 3.5rem 24px; border-bottom: 1px solid rgba(255,255,255,0.06); }
 .detail-main section:last-child { border-bottom: none; }
-.detail-main h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(2.25rem, 6vw, 4rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; margin: 0.75rem 0 1rem; }
-.detail-main h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+.detail-main h1 { font-family: var(--font-display); font-size: clamp(2.25rem, 6vw, 4rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; margin: 0.75rem 0 1rem; }
+.detail-main h2 { font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
 .detail-main h3 { font-size: 1rem; font-weight: 600; color: #f8f7f9; margin-bottom: 0.5rem; }
 .detail-main p { color: rgba(248,247,249,0.65); font-size: 0.9375rem; line-height: 1.7; }
 .detail-main ul li { color: rgba(248,247,249,0.65); font-size: 0.9375rem; line-height: 1.7; margin-bottom: 0.5rem; }
@@ -1309,7 +1309,7 @@ body.light-theme .more-projects-section {
 }
 
 .slider-card-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-size: 1.05rem;
 }
 
@@ -1354,7 +1354,7 @@ body.light-theme .more-projects-section {
 }
 
 .detail-main h3 {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
 }
 
 .d-card {
@@ -2201,3 +2201,275 @@ body.light-theme .language-toggle::after {
   .rs-page .tag { opacity: 1 !important; transform: none !important; animation: none !important; border: none !important; background: none !important; color: #222 !important; padding: 0 0.4rem 0 0 !important; }
   .rs-page .rs-date, .rs-page .rs-role { color: #7a5c00 !important; }
 }
+
+/* ============================================================
+   PREMIUM PASS (Dec 2026)
+   Serif headlines, switches in the top bar, large project covers,
+   calmer motion, one tag style, and gold used only where it counts.
+   ============================================================ */
+
+/* ---- 1. Editorial serif for headlines (Fraunces), DM Sans stays for text ---- */
+body { --font-display: 'Fraunces', Georgia, 'Times New Roman', serif; }
+.section-title,
+.hero-title,
+.project-title,
+.modal-title,
+.slider-card-title,
+.detail-main h1,
+.detail-main h2 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  font-optical-sizing: auto;
+}
+.section-title { line-height: 1.02; }
+.about-title em { font-family: var(--font-display); font-style: italic; font-weight: 400; }
+.detail-main h3,
+.modal-stat-value { font-weight: 600; }
+.logo-brand span {
+  font-weight: 500;
+  font-size: 1.3rem;
+  letter-spacing: 0.07em;
+}
+.nav-scrolled .logo-brand span { font-size: 1.22rem; }
+
+/* Keep the hero text on the same left edge as the rest of the page */
+.hero-container { width: 100%; }
+
+/* Hero headline: solid ivory, no glow, no sliding */
+.hero-title {
+  font-size: clamp(3.4rem, 8.4vw, 6.1rem);
+  line-height: 0.95;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #f4efe6;
+  text-shadow: none;
+  transform: none;
+  will-change: auto;
+}
+body.light-theme .hero-title {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #161410;
+  text-shadow: none;
+}
+html[lang="es"] .hero-title { line-height: 1.06; }
+
+/* ---- 2. Theme and language switches live in the top bar ---- */
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 1.25rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid rgba(248,247,249,0.12);
+}
+body.light-theme .nav-controls { border-left-color: rgba(22,20,16,0.12); }
+.mobile-controls { padding: 1rem 24px 0.25rem; }
+.mobile-controls:empty { display: none; }
+.mobile-controls .nav-controls { margin: 0; padding: 0; border: 0; gap: 0.75rem; }
+
+/* The menu button takes over below 1025px so the bar never crowds */
+@media (max-width: 1024px) {
+  .desktop-nav, .nav-icons { display: none; }
+  .mobile-menu-btn { display: flex; }
+}
+
+/* Flat, quiet switches (replaces the 3D pills) */
+.theme-toggle,
+.language-toggle {
+  width: 3.5rem;
+  height: 1.85rem;
+  padding: 0 0.5rem;
+  border: 1px solid rgba(248,247,249,0.16);
+  background: transparent;
+  color: rgba(248,247,249,0.7);
+  box-shadow: none;
+}
+.theme-toggle:hover,
+.language-toggle:hover {
+  border-color: rgba(248,247,249,0.34);
+  background: rgba(248,247,249,0.05);
+  box-shadow: none;
+}
+.theme-toggle:active,
+.language-toggle:active { box-shadow: none; }
+.theme-toggle::after,
+.language-toggle::after {
+  top: 3px;
+  left: 3px;
+  width: calc(1.85rem - 8px);
+  height: calc(1.85rem - 8px);
+  background: #f4efe6;
+  box-shadow: none;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s;
+}
+.language-toggle.is-spanish::after,
+body.light-theme .theme-toggle::after,
+body.light-theme .language-toggle.is-spanish::after { transform: translateX(1.65rem); }
+body.light-theme .language-toggle::after { transform: translateX(0); }
+.theme-toggle,
+.language-toggle,
+body.light-theme .theme-toggle,
+body.light-theme .language-toggle { padding: 0 3px; }
+.theme-icon,
+.lang-option {
+  width: calc(1.85rem - 8px);
+  min-width: 0;
+  text-shadow: none;
+  font-weight: 700;
+  font-size: 0.58rem;
+  letter-spacing: 0.02em;
+}
+.theme-svg { display: block; }
+.theme-icon-sun { color: #161410; }
+.theme-icon-moon { color: rgba(248,247,249,0.7); }
+body.light-theme .theme-toggle,
+body.light-theme .language-toggle {
+  border-color: rgba(22,20,16,0.2);
+  background: transparent;
+  color: rgba(22,20,16,0.68);
+  box-shadow: none;
+}
+body.light-theme .theme-toggle:hover,
+body.light-theme .language-toggle:hover {
+  border-color: rgba(22,20,16,0.38);
+  background: rgba(22,20,16,0.04);
+}
+body.light-theme .theme-toggle::after,
+body.light-theme .language-toggle::after {
+  background: #1c1915;
+  box-shadow: none;
+}
+body.light-theme .theme-icon,
+body.light-theme .lang-option { text-shadow: none; }
+body.light-theme .theme-icon-sun { color: rgba(22,20,16,0.68); }
+body.light-theme .theme-icon-moon { color: #f8f3ea; }
+
+/* ---- 3. Selected Work: large covers in a grid ---- */
+.slider-wrapper { margin: 0; }
+.work-grid.slider {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem 2rem;
+  overflow: visible;
+  padding: 0;
+  scroll-snap-type: none;
+}
+.work-card.slider-card,
+body.light-theme .work-card.slider-card {
+  flex: none;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  transform: none;
+  transition: none;
+}
+.work-card.slider-card::after { display: none; }
+.work-card.slider-card:hover { transform: none; box-shadow: none; }
+.work-card .slider-card-image {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.work-card .slider-card-image img { transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1); }
+.work-card:hover .slider-card-image img { transform: scale(1.035); }
+.work-card .slider-card-info {
+  padding: 1.15rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.work-card-category {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-faint);
+}
+.work-card .slider-card-title {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  line-height: 1.2;
+  margin: 0;
+}
+.work-card:focus-visible { outline-offset: 8px; border-radius: 16px; }
+
+/* Phones: one large cover at a time, swipe for the next */
+@media (max-width: 640px) {
+  .work-grid.slider {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -24px;
+    padding: 0 24px 0.5rem;
+    scroll-padding-inline: 24px;
+  }
+  .work-card.slider-card { flex: 0 0 84%; scroll-snap-align: start; }
+}
+
+/* ---- 4. Calmer motion ---- */
+.stagger > * {
+  transform: translateY(14px);
+  animation-duration: 0.7s;
+}
+.stagger > *:nth-child(1) { animation-delay: 0s; }
+.stagger > *:nth-child(2) { animation-delay: 0.06s; }
+.stagger > *:nth-child(3) { animation-delay: 0.12s; }
+.stagger > *:nth-child(4) { animation-delay: 0.18s; }
+.stagger > *:nth-child(5) { animation-delay: 0.24s; }
+.about-photo:hover { transform: none; box-shadow: var(--shadow); }
+.modal-content { animation: modalFade 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes modalFade { from { opacity: 0; transform: translateY(10px); } }
+@media (prefers-reduced-motion: reduce) {
+  .stagger > * { animation: none; opacity: 1; transform: none; }
+  .modal-content { animation: none; }
+  .work-card .slider-card-image img { transition: none; }
+}
+
+/* ---- 5. One quiet style and size for the About tags ---- */
+#about .skills-cloud { gap: 0.5rem; }
+#about .skills-cloud .tag {
+  font-size: 0.875rem;
+  padding: 0.45rem 1rem;
+  background: transparent;
+  border: 1px solid rgba(248,247,249,0.16);
+  color: rgba(248,247,249,0.8);
+  opacity: 1;
+  transform: none;
+  animation: none;
+  will-change: auto;
+  box-shadow: none;
+  transition: border-color 0.3s, color 0.3s;
+}
+#about .skills-cloud .tag:hover {
+  transform: none !important;
+  box-shadow: none;
+  background: transparent;
+  border-color: rgba(248,247,249,0.4);
+  color: #f8f7f9;
+}
+body.light-theme #about .skills-cloud .tag {
+  border-color: rgba(22,20,16,0.18);
+  color: rgba(22,20,16,0.78);
+  background: transparent;
+}
+body.light-theme #about .skills-cloud .tag:hover {
+  border-color: rgba(22,20,16,0.42);
+  color: #161410;
+}
+
+/* ---- 6. Gold only where it counts ---- */
+.featured-card { box-shadow: 0 30px 80px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.06); }
+body.light-theme .featured-card { box-shadow: 0 30px 70px -24px rgba(65,48,26,0.28), 0 0 0 1px rgba(38,31,20,0.1); }
+
+/* Bigger switches inside the phone menu, easier to tap */
+.mobile-controls .theme-toggle,
+.mobile-controls .language-toggle { zoom: 1.2; }
+
+/* Large serif headings read big; cap the biggest ones a little lower */
+.section-title { font-size: clamp(2.75rem, 7vw, 5.5rem); }
