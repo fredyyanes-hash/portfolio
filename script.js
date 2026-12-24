@@ -531,6 +531,7 @@ const enToEs = {
   'I respond fast and I come prepared.': 'Respondo rápido y llego preparado.',
   'Graphic & Interactive Design': 'Diseño Gráfico e Interactivo',
   'Close modal': 'Cerrar modal',
+  'Close project': 'Cerrar proyecto',
   'Toggle menu': 'Abrir o cerrar menú',
   'Display settings': 'Opciones de visualización',
   'Go to project 1': 'Ir al proyecto 1',
@@ -1036,7 +1037,7 @@ allNavLinks.forEach(link => {
     const navH = mainNav.offsetHeight;
     window.scrollTo({ top: el.offsetTop - navH, behavior: 'smooth' });
     setActiveNav(id);
-    qs('#mobile-menu').classList.add('hidden');
+    setMobileMenu(false);
   });
 });
 
@@ -1100,8 +1101,15 @@ window.addEventListener('scroll', () => {
   }
 }, { passive: true });
 
-qs('#mobile-menu-btn').addEventListener('click', () =>
-  qs('#mobile-menu').classList.toggle('hidden'));
+// Keep the menu button's aria-expanded in sync so screen readers announce open/closed.
+const mobileMenu    = qs('#mobile-menu');
+const mobileMenuBtn = qs('#mobile-menu-btn');
+function setMobileMenu(open) {
+  mobileMenu.classList.toggle('hidden', !open);
+  mobileMenuBtn.setAttribute('aria-expanded', String(open));
+}
+mobileMenuBtn.addEventListener('click', () =>
+  setMobileMenu(mobileMenu.classList.contains('hidden')));
 
 // ==================== TAG FLOATING ====================
 function initTagFloating() {
@@ -1144,7 +1152,9 @@ function renderSlider() {
   qsa('.slider-card').forEach(card => {
     const open = () => openProjectModal(moreProjects[+card.dataset.index]);
     card.addEventListener('click', open);
-    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(); });
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+    });
   });
   qsa('.dot').forEach(dot => dot.addEventListener('click', () => scrollToSlide(+dot.dataset.slide)));
   updateSlider();
@@ -1177,8 +1187,14 @@ const modalTitle    = qs('#modal-title');
 const modalDesc     = qs('#modal-description');
 const modalDetails  = qs('#modal-details');
 const modalContent  = qs('#project-modal .modal-content');
+const pageContent   = qs('#app');
+let modalReturnFocus = null;
+
+function isModalOpen() { return !modalOverlay.classList.contains('hidden'); }
 
 function openProjectModal(project) {
+  // Remember which card opened the popup so focus can go back to it on close.
+  modalReturnFocus = document.activeElement;
   modalImage.src     = project.image;
   modalImage.alt     = project.imageAlt || project.title;
   modalCategory.textContent = project.category;
@@ -1208,12 +1224,35 @@ function openProjectModal(project) {
   modalContent.scrollTop = 0;
   modalOverlay.scrollTop = 0;
   document.body.style.overflow = 'hidden';
+  // Hide the page behind from keyboard and screen readers, then move focus into the popup.
+  pageContent.inert = true;
+  pageContent.setAttribute('aria-hidden', 'true');
+  modalClose.focus({ preventScroll: true });
 }
 
 function closeModal() {
+  if (!isModalOpen()) return;
   modalOverlay.classList.add('hidden');
   document.body.style.overflow = '';
+  pageContent.inert = false;
+  pageContent.removeAttribute('aria-hidden');
+  if (modalReturnFocus && document.contains(modalReturnFocus)) {
+    modalReturnFocus.focus({ preventScroll: true });
+  }
+  modalReturnFocus = null;
 }
+
+// Keep Tab and Shift+Tab inside the popup while it is open.
+modalOverlay.addEventListener('keydown', e => {
+  if (e.key !== 'Tab') return;
+  const focusable = [...modalOverlay.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+    .filter(el => el.offsetParent !== null);
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last  = focusable[focusable.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
 
 modalClose.addEventListener('click', closeModal);
 modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
@@ -1221,5 +1260,7 @@ modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) clo
 // ==================== KEYBOARD ====================
 // The Discount Beds Belfast case study now lives on its own page: /discount-beds-belfast/
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeModal();
+  if (e.key !== 'Escape') return;
+  if (isModalOpen()) { closeModal(); return; }
+  if (!mobileMenu.classList.contains('hidden')) { setMobileMenu(false); mobileMenuBtn.focus(); }
 });
