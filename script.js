@@ -153,6 +153,7 @@ const moreProjects = [
         { src: "images/allergyguard/instructor-review-iteration.webp", alt: "Before and after versions of the Results and Menu screens after the instructor review: the after versions add teal header bands, solid status chips, a colored edge on each dish card and icon tiles on menu rows", caption: "Results and Menu, before and after my instructor's review." }
       ],
       outcome: "A class brief became an app that answers a guest's allergy question for every dish on the menu, with a reason the server can repeat and a record the restaurant can stand behind. Working solo from interviews to prototype taught me to cut scope early and design for the floor, with gloves, glare and noise in mind, and the instructor review showed me that a clear structure only feels finished once color and hierarchy do the work at a glance.",
+      link: { href: "https://www.figma.com/proto/n0TbeCpi74YtMMApfxGdsY/Freelance-Job?node-id=277-20&page-id=2%3A18&starting-point-node-id=379%3A2687&t=Iuy1u5hAeA2JDAcv-1", label: "View the Figma Prototype" },
     }
   },
   {
@@ -610,7 +611,8 @@ Object.assign(enToEs, {
   'Cristo Republic Coffee is a fictional family coffee brand from the Salvadoran highlands. The six-page site (Home, Shop, Our Coffee, About Us, Blog and a Coffee Club page) tells the brand\'s story through photography and cultural storytelling, with a shop you can actually click through.': 'Cristo Republic Coffee es una marca familiar ficticia de café de las montañas de El Salvador. El sitio de seis páginas (Inicio, Tienda, Nuestro Café, Nosotros, Blog y Coffee Club) cuenta la historia de la marca con fotografía y narrativa cultural, y tiene una tienda que se puede recorrer de verdad.',
   'UI/UX Designer & Developer – Designed the complete user experience in Figma and Photoshop, then built the site in hand-coded HTML, CSS and JavaScript.': 'Diseñador UI/UX y desarrollador: diseñé la experiencia completa en Figma y Photoshop y luego construí el sitio a mano en HTML, CSS y JavaScript.',
   'Create an engaging digital experience that honors Salvadoran coffee traditions while feeling like a real, modern coffee shop online.': 'Crear una experiencia digital atractiva que honre las tradiciones del café salvadoreño y se sienta como una tienda de café moderna y real en línea.',
-  'Visit the Live Site': 'Ver el sitio en vivo'
+  'Visit the Live Site': 'Ver el sitio en vivo',
+  'View the Figma Prototype': 'Ver el prototipo en Figma'
 });
 
 Object.assign(enToEs, {
@@ -1185,6 +1187,8 @@ function openProjectModal(project) {
 
   let html = '';
   const d = project.details || {};
+  // The live site (or prototype) link sits at the very top so visitors find it without scrolling.
+  if (d.link)      html += `<a href="${d.link.href}" target="_blank" rel="noopener" class="view-project-link modal-link">${d.link.label} <span class="external-icon" aria-hidden="true">↗</span></a>`;
   if (d.overview)  html += `<h3>Overview</h3><p>${d.overview}</p>`;
   if (d.role)      html += `<h3>My Role</h3><p>${d.role}</p>`;
   if (d.tools)     html += `<h3>Tools</h3><div class="skills-tags">${d.tools.map(t=>`<span class="tag">${t}</span>`).join('')}</div>`;
@@ -1195,7 +1199,6 @@ function openProjectModal(project) {
   if (d.updates)   html += `<ul class="modal-updates">${d.updates.map(u=>`<li><h4>${u.title}</h4><p>${u.text}</p></li>`).join('')}</ul>`;
   if (d.gallery)   html += `<div class="modal-gallery">${d.gallery.map(g=>`<figure${g.size ? ` class="is-${g.size}"` : ''}><img src="${g.src}" alt="${g.alt}" loading="lazy"><figcaption>${g.caption}</figcaption></figure>`).join('')}</div>`;
   if (d.outcome)   html += `<h3>Outcome</h3><p>${d.outcome}</p>`;
-  if (d.link)      html += `<a href="${d.link.href}" target="_blank" rel="noopener" class="view-project-link modal-link">${d.link.label} <span class="external-icon" aria-hidden="true">↗</span></a>`;
   modalDetails.innerHTML = html;
   translateTextNodes(modalOverlay);
 
