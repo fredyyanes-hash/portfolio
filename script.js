@@ -524,8 +524,6 @@ const enToEs = {
   'Read the Case Study': 'Leer el Caso de Estudio',
   'More Projects': 'Más Proyectos',
   'A range of work across branding, illustration, packaging, and UI — built while learning to think like a designer.': 'Una variedad de trabajos en branding, ilustración, empaque e UI, desarrollados mientras aprendía a pensar como diseñador.',
-  'Scroll left': 'Desplazar a la izquierda',
-  'Scroll right': 'Desplazar a la derecha',
   "Let's Build Something.": 'Construyamos Algo.',
   "I'm actively looking for junior design roles and internships in Orlando and beyond — particularly in agencies, hospitality brands, lifestyle brands, or digital product teams where strong process matters as much as the final deliverable.": 'Estoy buscando activamente roles junior de diseño e internships en Orlando y más allá, especialmente en agencias, marcas de hospitalidad, marcas lifestyle o equipos de producto digital donde un proceso sólido importe tanto como el resultado final.',
   'I respond fast and I come prepared.': 'Respondo rápido y llego preparado.',
@@ -534,16 +532,6 @@ const enToEs = {
   'Close project': 'Cerrar proyecto',
   'Toggle menu': 'Abrir o cerrar menú',
   'Display settings': 'Opciones de visualización',
-  'Go to project 1': 'Ir al proyecto 1',
-  'Go to project 2': 'Ir al proyecto 2',
-  'Go to project 3': 'Ir al proyecto 3',
-  'Go to project 4': 'Ir al proyecto 4',
-  'Go to project 5': 'Ir al proyecto 5',
-  'Go to project 6': 'Ir al proyecto 6',
-  'Go to project 7': 'Ir al proyecto 7',
-  'Go to project 8': 'Ir al proyecto 8',
-  'Go to project 9': 'Ir al proyecto 9',
-  'Go to project 10': 'Ir al proyecto 10',
   'Branding & Promotional': 'Branding y Promoción',
   'Web Design': 'Diseño Web',
   'UI/UX Design': 'Diseño UI/UX',
@@ -1089,16 +1077,6 @@ window.addEventListener('scroll', () => {
   if (heroImage) heroImage.style.transform = `translateY(${scrollY * 0.08}px) scale(1.08)`;
   if (deco1) deco1.style.transform = `translateY(${scrollY * 0.05}px) translateX(${scrollY * 0.03}px)`;
   if (deco2) deco2.style.transform = `translateY(${scrollY * -0.06}px) translateX(${scrollY * -0.02}px)`;
-
-  // H1 Text Sliding Animation on Scroll
-  const heroSection = qs('#home');
-  const heroTitle = qs('.hero-title');
-  if (heroSection && heroTitle) {
-    const heroRect = heroSection.getBoundingClientRect();
-    const heroProgress = -heroRect.top / (heroRect.height + window.innerHeight);
-    const slideAmount = Math.min(Math.max(heroProgress * 15, 0), 8);
-    heroTitle.style.transform = `translateX(${slideAmount}%)`;
-  }
 }, { passive: true });
 
 // Keep the menu button's aria-expanded in sync so screen readers announce open/closed.
@@ -1111,43 +1089,35 @@ function setMobileMenu(open) {
 mobileMenuBtn.addEventListener('click', () =>
   setMobileMenu(mobileMenu.classList.contains('hidden')));
 
-// ==================== TAG FLOATING ====================
-function initTagFloating() {
-  qsa('.skills-cloud .tag').forEach((tag, i) => {
-    const dur  = (3.5 + Math.random() * 2.5).toFixed(2) + 's';
-    const del  = (Math.random() * 2).toFixed(2) + 's';
-    tag.style.setProperty('--float-dur', dur);
-    tag.style.setProperty('--float-delay', del);
-    const delay = (parseInt(tag.style.getPropertyValue('--d') || 0) * 60 + 200);
-    setTimeout(() => tag.classList.add('floating'), delay + 420);
-  });
+// The theme and language switches sit in the top bar on wide screens and
+// move into the menu when the menu button takes over (same breakpoint as the CSS).
+const navControls    = qs('#nav-controls');
+const mobileControls = qs('#mobile-controls');
+const compactNav     = window.matchMedia('(max-width: 1024px)');
+function placeNavControls() {
+  if (!navControls || !mobileControls) return;
+  if (compactNav.matches) mobileControls.appendChild(navControls);
+  else mobileMenuBtn.before(navControls);
 }
-initTagFloating();
+placeNavControls();
+compactNav.addEventListener('change', placeNavControls);
 
-// ==================== SLIDER ====================
-const slider      = qs('#slider');
-const prevBtn     = qs('#slider-prev');
-const nextBtn     = qs('#slider-next');
-const dotsWrap    = qs('#slider-dots');
-const CARD_W      = 286 + 20;
+// ==================== SELECTED WORK GRID ====================
+// Large covers in a grid (desktop) or a swipe row (phones); each opens the project popup.
+const slider = qs('#slider');
 
 function renderSlider() {
   slider.innerHTML = moreProjects.map((p, i) => `
-    <div class="slider-card" data-index="${i}" role="button" tabindex="0" aria-label="${p.title}">
+    <div class="slider-card work-card" data-index="${i}" role="button" tabindex="0" aria-label="${p.title}">
       <div class="slider-card-image${p.imageFit === 'contain' ? ' slider-card-image--contain' : ''}">
         <img src="${p.image}" alt="${p.imageAlt || p.title}" loading="lazy">
-        <span class="slider-card-category">${p.category}</span>
       </div>
       <div class="slider-card-info">
+        <span class="work-card-category">${p.category}</span>
         <h3 class="slider-card-title">${p.title}</h3>
-        <p class="slider-card-desc">${p.description}</p>
       </div>
     </div>
   `).join('');
-
-  dotsWrap.innerHTML = moreProjects.map((_,i) =>
-    `<button class="dot" data-slide="${i}" aria-label="Go to project ${i+1}"></button>`
-  ).join('');
 
   qsa('.slider-card').forEach(card => {
     const open = () => openProjectModal(moreProjects[+card.dataset.index]);
@@ -1156,24 +1126,7 @@ function renderSlider() {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
     });
   });
-  qsa('.dot').forEach(dot => dot.addEventListener('click', () => scrollToSlide(+dot.dataset.slide)));
-  updateSlider();
 }
-
-function updateSlider() {
-  const canLeft  = slider.scrollLeft > 2;
-  const canRight = slider.scrollLeft < slider.scrollWidth - slider.clientWidth - 2;
-  prevBtn.disabled = !canLeft;
-  nextBtn.disabled = !canRight;
-  const maxIndex = moreProjects.length - 1;
-  const active = Math.max(0, Math.min(maxIndex, Math.round(slider.scrollLeft / CARD_W)));
-  qsa('.dot').forEach((d,i) => d.classList.toggle('active', i === active));
-}
-
-function scrollToSlide(i) { slider.scrollTo({ left: i * CARD_W, behavior: 'smooth' }); }
-prevBtn.addEventListener('click', () => slider.scrollBy({ left: -CARD_W, behavior: 'smooth' }));
-nextBtn.addEventListener('click', () => slider.scrollBy({ left:  CARD_W, behavior: 'smooth' }));
-slider.addEventListener('scroll', updateSlider, { passive: true });
 renderSlider();
 setLanguage(currentLanguage);
 enhanceGlowButtons();
