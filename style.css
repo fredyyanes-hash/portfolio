@@ -718,7 +718,7 @@ a { color: inherit; text-decoration: none; }
 .modal-gallery figure.is-poster { width: 100%; max-width: 420px; justify-self: center; }
 @media (max-width: 640px) { .modal-gallery figure.is-small { width: 100%; } }
 .modal-gallery figcaption { font-size: 0.8125rem; margin-top: 0.5rem; color: rgba(248,247,249,0.55); }
-.modal-link { margin-top: 1.5rem; }
+.modal-link { margin: 0 0 0.5rem; }
 
 /* detail overlay ... (keep existing detail styles from previous code, unchanged) */
 /* I'll include them for completeness but they are the same as before */
@@ -1912,6 +1912,7 @@ body.cs-page.light-theme {
 .cs-browser img { width: 100%; cursor: zoom-in; }
 
 .cs-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.cs-actions-top { margin: 1.5rem 0 2rem; }
 .cs-lead { font-size: 1.0625rem !important; margin: -0.75rem 0 1.75rem; max-width: 620px; }
 .cs-subhead { font-size: 1.25rem !important; margin: 2.5rem 0 1rem !important; }
 .cs-compare-label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-faint); margin-bottom: 0.5rem; }
