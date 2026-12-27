@@ -8,8 +8,8 @@ const moreProjects = [
     title: "HarborTrust Credit Union",
     description: "A fictional credit union website designed and built with my I-4 Studio team for the Advanced Interactive Design II class at Valencia College, then turned into a live, working prototype on GitHub Pages.",
     category: "Web Design",
-    image: "images/harbortrust/cover-devices-mockup.webp",
-    imageAlt: "The HarborTrust home page on a laptop next to the same page on a phone, with the lighthouse logo and the headline Banking Built Around You",
+    image: "images/harbortrust/cover-showcase.webp",
+    imageAlt: "A HarborTrust website and digital platform showcase: the lighthouse logo above a desktop monitor and three more page previews",
     details: {
       overview: "HarborTrust Credit Union is a fictional client created for a class project, so it has no real members, accounts or products. My team, an agency we named I-4 Studio, designed its website in Figma. We chose a lighthouse as the brand mark, built a shared design system, and designed the screens for personal and business banking, loans, financial education, community pages, locations and appointments, and membership. After the design was done, I helped turn those screens into a live site you can click through.",
       role: "UX/UI Director on a team project – I helped lead the design team, ran the technical team's meetings, helped finish the design system, and designed and built high-fidelity screens. I then translated the final Figma design into the live HTML, CSS and JavaScript prototype, using Claude as a coding assistant.",
@@ -27,8 +27,10 @@ const moreProjects = [
         { title: "Published it", text: "The site lives in a GitHub repository and is served by GitHub Pages, so every update goes live and anyone can open the real site." }
       ],
       gallery: [
-        { src: "images/harbortrust/pages.webp", alt: "Four HarborTrust pages on desktop: the personal checking page, the loan calculators, the locations finder and the home page with its login panel", caption: "Four pages on desktop: checking, calculators, locations and the home page." },
-        { src: "images/harbortrust/phones.webp", alt: "Three phone screens of the HarborTrust site: the home page, the loans page and the loan payment calculator", caption: "On a phone: the home page, the loans page and the loan calculator." }
+        { src: "images/harbortrust/devices-home.webp", alt: "The HarborTrust home page on a laptop and on a phone: the lighthouse logo, the headline Banking Built Around You and the secure login panel", caption: "The home page on a laptop and a phone." },
+        { src: "images/harbortrust/devices-calculators.webp", alt: "The HarborTrust loan calculators page on a laptop next to the loans page on a phone", caption: "The loan calculators on a laptop and the loans page on a phone." },
+        { src: "images/harbortrust/logo-in-office.webp", alt: "A concept mockup of the HarborTrust lighthouse logo on the brick wall of a bank office where two people shake hands, with the logo repeated on a laptop and a folder", caption: "Concept mockup: the logo on a branch wall, a laptop and a folder." },
+        { src: "images/harbortrust/logo-team-wall.webp", alt: "A concept mockup of a group of smiling people giving a thumbs up in front of a large HarborTrust lighthouse logo on a wall", caption: "Concept mockup: the logo as a wall graphic behind a team." }
       ],
       outcome: "A complete, clickable prototype of a fictional credit union, live online and built from a team design without changing it. HarborTrust is a class project: its rates, products and people are sample content, and no real login, application or payment exists.",
       link: { href: "https://fredyyanes-hash.github.io/HarborTrust-Credit-Union/", label: "Visit the Live Site" },
@@ -962,12 +964,16 @@ Object.assign(enToEs, {
   "Checked accessibility": "Revisé la accesibilidad",
   "I ran an automated accessibility check across the pages and fixed what it found: labeled form fields, one main area per page, keyboard focus in menus and pop-ups, and clearer text color where it was too light.": "Ejecuté una revisión automática de accesibilidad en todas las páginas y corregí lo que encontró: campos de formulario con etiquetas, un área principal por página, enfoque de teclado en menús y ventanas emergentes, y un color de texto más claro donde era demasiado tenue.",
   "The site lives in a GitHub repository and is served by GitHub Pages, so every update goes live and anyone can open the real site.": "El sitio vive en un repositorio de GitHub y se sirve con GitHub Pages, así que cada actualización se publica y cualquiera puede abrir el sitio real.",
-  "Four HarborTrust pages on desktop: the personal checking page, the loan calculators, the locations finder and the home page with its login panel": "Cuatro páginas de HarborTrust en computadora: la página de cuentas corrientes personales, las calculadoras de préstamos, el localizador de sucursales y la página de inicio con su panel de acceso",
-  "Four pages on desktop: checking, calculators, locations and the home page.": "Cuatro páginas en computadora: cuentas corrientes, calculadoras, sucursales y la página de inicio.",
-  "Three phone screens of the HarborTrust site: the home page, the loans page and the loan payment calculator": "Tres pantallas de teléfono del sitio de HarborTrust: la página de inicio, la página de préstamos y la calculadora de pagos de préstamo",
-  "On a phone: the home page, the loans page and the loan calculator.": "En un teléfono: la página de inicio, la página de préstamos y la calculadora de préstamos.",
   "A complete, clickable prototype of a fictional credit union, live online and built from a team design without changing it. HarborTrust is a class project: its rates, products and people are sample content, and no real login, application or payment exists.": "Un prototipo completo y navegable de una cooperativa de crédito ficticia, publicado en línea y construido a partir del diseño del equipo sin modificarlo. HarborTrust es un proyecto de clase: sus tasas, productos y personas son contenido de muestra y no existe ningún inicio de sesión, solicitud ni pago real.",
-  "The HarborTrust home page on a laptop next to the same page on a phone, with the lighthouse logo and the headline Banking Built Around You": "La página de inicio de HarborTrust en una laptop junto a la misma página en un teléfono, con el logo del faro y el titular Banking Built Around You"
+  "The HarborTrust home page on a laptop and on a phone: the lighthouse logo, the headline Banking Built Around You and the secure login panel": "La página de inicio de HarborTrust en una laptop y en un teléfono: el logo del faro, el titular Banking Built Around You y el panel de acceso seguro",
+  "The home page on a laptop and a phone.": "La página de inicio en una laptop y en un teléfono.",
+  "The HarborTrust loan calculators page on a laptop next to the loans page on a phone": "La página de calculadoras de préstamos de HarborTrust en una laptop junto a la página de préstamos en un teléfono",
+  "The loan calculators on a laptop and the loans page on a phone.": "Las calculadoras de préstamos en una laptop y la página de préstamos en un teléfono.",
+  "A concept mockup of the HarborTrust lighthouse logo on the brick wall of a bank office where two people shake hands, with the logo repeated on a laptop and a folder": "Un mockup conceptual del logo del faro de HarborTrust en la pared de ladrillo de una oficina bancaria donde dos personas se dan la mano, con el logo repetido en una laptop y una carpeta",
+  "Concept mockup: the logo on a branch wall, a laptop and a folder.": "Mockup conceptual: el logo en la pared de una sucursal, una laptop y una carpeta.",
+  "A concept mockup of a group of smiling people giving a thumbs up in front of a large HarborTrust lighthouse logo on a wall": "Un mockup conceptual de un grupo de personas sonrientes con el pulgar arriba frente a un gran logo del faro de HarborTrust en una pared",
+  "Concept mockup: the logo as a wall graphic behind a team.": "Mockup conceptual: el logo como gráfico de pared detrás de un equipo.",
+  "A HarborTrust website and digital platform showcase: the lighthouse logo above a desktop monitor and three more page previews": "Una muestra del sitio web y la plataforma digital de HarborTrust: el logo del faro sobre un monitor de escritorio y tres vistas previas más de páginas"
 });
 
 const esToEn = Object.fromEntries(Object.entries(enToEs).map(([en, es]) => [es, en]));
